@@ -1496,7 +1496,7 @@ window.STORE = {
     $('#svcbox').innerHTML = '<div style="text-align:center;padding:14px"><div class="ok">' + ic('check') + '</div><h2>' + title + '</h2><p style="color:var(--sub);margin:6px 0 16px">اضغط الزر لإرسال التفاصيل عبر واتساب ونرد عليك بأقرب وقت.</p><a class="btn wa" target="_blank" rel="noopener" href="' + wa(msg) + '">' + ic('chat') + ' أرسل عبر واتساب</a></div>';
   }
 
-  document.addEventListener('click', function (e) {
+  document.addEventListener('click', async function (e) {
     var t = e.target.closest('[data-act]'); if (!t) { var sg = $('#sugg'); if (sg && !e.target.closest('.search')) sg.classList.remove('on'); return; }
     var a = t.getAttribute('data-act'), id = t.getAttribute('data-id'), r = parse();
     if (a === 'add') { N.cartAdd(id, 1); badge(); toast('تمت الإضافة إلى السلة'); }

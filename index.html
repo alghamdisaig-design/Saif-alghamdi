@@ -1540,7 +1540,10 @@ window.STORE = {
       var signup = await supabaseClient.auth.signUp({
         email: em,
         password: pw,
-        options: { data: { full_name: nm, phone: phone } }
+        options: {
+          emailRedirectTo: 'https://alghamdisaig-design.github.io/Saif-alghamdi/',
+          data: { full_name: nm, phone: phone }
+        }
       });
       if (signup.error) { authMessage(signup.error.message || 'تعذر إنشاء الحساب. تحقق من البيانات وحاول مجدداً.', 'error'); return; }
       if (!signup.data.session) {

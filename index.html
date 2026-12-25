@@ -1102,6 +1102,7 @@ window.STORE = {
 })(typeof window !== 'undefined' ? window : global);
 
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* Nuvostack – واجهة المتجر (JavaScript عادي، بدون React وبدون سيرفر) */
 (function () {
@@ -1111,27 +1112,34 @@ window.STORE = {
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var A = window.NVApp = {};
   var main;
-  // Demo-only local buyer database: stored in this browser's localStorage.
-  var BUYERS_KEY = 'nuvostack_demo_buyers_v1', SESSION_KEY = 'nuvostack_demo_session_v1';
+  // Supabase buyer authentication and profile storage.
+  var SUPABASE_URL = 'https://mnyntjrortycaodhhwma.supabase.co';
+  var SUPABASE_ANON_KEY = 'sb_publishable_ZblDe__gaLILvPaUENUY1A_-7Wo4-t6';
+  var supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
   var authUser = null;
-  function buyersGet() { try { var v = JSON.parse(localStorage.getItem(BUYERS_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (_) { return []; } }
-  function buyersSave(v) { localStorage.setItem(BUYERS_KEY, JSON.stringify(v)); }
-  function passwordDigest(value) {
-    // Hashes the password for this classroom/demo build; this is not production authentication.
-    if (window.crypto && crypto.subtle && window.TextEncoder) {
-      return crypto.subtle.digest('SHA-256', new TextEncoder().encode(value)).then(function (buf) {
-        return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
-      });
-    }
-    var h = 2166136261; for (var i = 0; i < value.length; i++) { h ^= value.charCodeAt(i); h = Math.imul(h, 16777619); }
-    return Promise.resolve('demo-' + (h >>> 0).toString(16));
+  async function loadBuyerProfile(user) {
+    if (!user) { authUser = null; return null; }
+    var result = await supabaseClient.from('buyer_profiles').select('full_name, phone').eq('id', user.id).maybeSingle();
+    if (result.error) throw result.error;
+    var meta = user.user_metadata || {};
+    authUser = {
+      id: user.id,
+      email: user.email || '',
+      full_name: result.data && result.data.full_name || meta.full_name || user.email || '',
+      phone: result.data && result.data.phone || meta.phone || ''
+    };
+    return authUser;
   }
-  function sessionSave(user) { authUser = user; localStorage.setItem(SESSION_KEY, user.email); }
-  function sessionLoad() { var email = localStorage.getItem(SESSION_KEY); authUser = email ? buyersGet().filter(function (u) { return u.email === email; })[0] || null : null; }
+  async function sessionLoad() {
+    var result = await supabaseClient.auth.getSession();
+    if (result.error) throw result.error;
+    if (result.data.session) await loadBuyerProfile(result.data.session.user);
+    else authUser = null;
+  }
   function authMessage(msg, type) { var box = $('#accountMsg'); if (box) { box.textContent = msg; box.className = 'account-msg show ' + (type || 'success'); } }
   function viewAccount(route) {
     if (authUser) {
-      main.innerHTML = crumbs([['حساب المشتري']]) + '<div class="account-wrap"><div class="account-card"><h1>حساب المشتري</h1><p class="account-sub">مرحباً بك في Nuvostack.</p><div class="account-user"><b>' + esc(authUser.full_name || authUser.email) + '</b><p>' + esc(authUser.email || '') + '</p><p>' + esc(authUser.phone || '') + '</p></div><p class="account-sub" style="margin-bottom:14px">حساب تجريبي محفوظ على هذا المتصفح.</p><button class="btn full" data-act="account-logout">تسجيل الخروج</button></div></div>'; return;
+      main.innerHTML = crumbs([['حساب المشتري']]) + '<div class="account-wrap"><div class="account-card"><h1>حساب المشتري</h1><p class="account-sub">مرحباً بك في Nuvostack.</p><div class="account-user"><b>' + esc(authUser.full_name || authUser.email) + '</b><p>' + esc(authUser.email || '') + '</p><p>' + esc(authUser.phone || '') + '</p></div><p class="account-sub" style="margin-bottom:14px">حسابك محفوظ بأمان ويمكنك تسجيل الدخول من أجهزتك.</p><button class="btn full" data-act="account-logout">تسجيل الخروج</button></div></div>'; return;
     }
     var register = route.q.mode === 'register';
     main.innerHTML = crumbs([['حساب المشتري']]) + '<div class="account-wrap"><div class="account-card"><h1>' + (register ? 'إنشاء حساب مشتري' : 'تسجيل دخول المشترين') + '</h1><p class="account-sub">' + (register ? 'أنشئ حسابك لمتابعة مشترياتك.' : 'أهلاً بك مجدداً في Nuvostack.') + '</p>' +
@@ -1499,7 +1507,7 @@ window.STORE = {
     else if (a === 'ptab') { pdpTab = t.getAttribute('data-t'); $$('.tabs2 button').forEach(function (b) { b.classList.toggle('on', b === t); }); $('#tabp').innerHTML = A.tabs.filter(function (x) { return x[0] === pdpTab; })[0][2]; }
     else if (a === 'cq') { var l = N.cartGet().filter(function (x) { return x.key === t.getAttribute('data-k'); })[0]; if (l) N.cartSetQty(l.key, l.qty + Number(t.getAttribute('data-d'))); viewCart(); badge(); }
     else if (a === 'rm') { N.cartRemove(t.getAttribute('data-k')); viewCart(); badge(); }
-    else if (a === 'account-logout') { authUser = null; localStorage.removeItem(SESSION_KEY); location.hash = '#/account'; render(); }
+    else if (a === 'account-logout') { await supabaseClient.auth.signOut(); authUser = null; location.hash = '#/account'; render(); }
     else if (a === 'menu') { $('#nav').classList.add('on'); $('#scrim').classList.add('on'); }
     else if (a === 'closeMenu') closeMenu();
     else if (a === 'filters') { var sd = $('#side'); sd.classList.toggle('on'); $('#sx').style.display = sd.classList.contains('on') ? 'grid' : 'none'; }
@@ -1526,19 +1534,27 @@ window.STORE = {
     if (f.id === 'sform') { e.preventDefault(); var v = $('#q').value.trim(); location.hash = hashOf({ q: v }); $('#sugg').classList.remove('on'); return; }
     if (!kind) return; e.preventDefault();
     if (kind === 'buyer-register') {
-      var nm = f.elements.full_name.value.trim(), em = f.elements.email.value.trim(), pw = f.elements.password.value;
+      var nm = f.elements.full_name.value.trim(), em = f.elements.email.value.trim().toLowerCase(), pw = f.elements.password.value;
+      var phone = f.elements.phone.value.trim();
       if (nm.length < 3 || pw.length < 6) { authMessage('تأكد من الاسم وكلمة المرور (6 أحرف على الأقل).', 'error'); return; }
-      var phone = f.elements.phone.value.trim(), normalizedEmail = em.toLowerCase();
-      var existing = buyersGet();
-      if (existing.some(function (u) { return u.email === normalizedEmail; })) { authMessage('هذا البريد مسجل مسبقاً. سجّل الدخول بدلاً من إنشاء حساب جديد.', 'error'); return; }
-      var digest = await passwordDigest(pw);
-      var buyer = { id: 'buyer_' + Date.now().toString(36), full_name: nm, email: normalizedEmail, phone: phone, password_hash: digest, created_at: new Date().toISOString() };
-      existing.push(buyer); buyersSave(existing); sessionSave(buyer); location.hash = '#/account'; render();
+      var signup = await supabaseClient.auth.signUp({
+        email: em,
+        password: pw,
+        options: { data: { full_name: nm, phone: phone } }
+      });
+      if (signup.error) { authMessage(signup.error.message || 'تعذر إنشاء الحساب. تحقق من البيانات وحاول مجدداً.', 'error'); return; }
+      if (!signup.data.session) {
+        authMessage('تم إنشاء الحساب. تحقق من بريدك الإلكتروني لتأكيده، ثم سجّل الدخول.', 'success');
+        return;
+      }
+      await loadBuyerProfile(signup.data.user);
+      location.hash = '#/account'; render();
     } else if (kind === 'buyer-login') {
       var loginEmail = f.elements.email.value.trim().toLowerCase(), loginPassword = f.elements.password.value;
-      var buyerList = buyersGet(), found = buyerList.filter(function (u) { return u.email === loginEmail; })[0];
-      if (!found || found.password_hash !== await passwordDigest(loginPassword)) { authMessage('البريد الإلكتروني أو كلمة المرور غير صحيحة.', 'error'); return; }
-      sessionSave(found); location.hash = '#/account'; render();
+      var login = await supabaseClient.auth.signInWithPassword({ email: loginEmail, password: loginPassword });
+      if (login.error) { authMessage('البريد الإلكتروني أو كلمة المرور غير صحيحة.', 'error'); return; }
+      await loadBuyerProfile(login.data.user);
+      location.hash = '#/account'; render();
     } else if (kind === 'coupon') { var c = f.elements.c.value.trim().toUpperCase(); if (!c) { couponCode = ''; viewCart(); return; } if (S.settings.coupons[c]) { couponCode = c; toast('تم تطبيق ' + S.settings.coupons[c].label); } else { couponCode = ''; toast('كود الخصم غير صحيح'); } viewCart(); }
     else if (kind === 'checkout') {
       if (!validate(f, [['name', 'min3'], ['phone', 'phone'], ['city'], ['district'], ['address']])) return;
@@ -1558,8 +1574,10 @@ window.STORE = {
     sg.classList.add('on');
   });
 
-  A.start = function () {
-    main = $('#main'); sessionLoad(); chrome(); window.addEventListener('hashchange', render); render();
+  A.start = async function () {
+    main = $('#main');
+    try { await sessionLoad(); } catch (err) { console.error('Supabase session error:', err); }
+    chrome(); window.addEventListener('hashchange', render); render();
   };
 })();
 

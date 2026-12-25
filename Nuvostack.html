@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuvostack | تجميعات وقطع كمبيوتر</title>
+<meta name="description" content="تجميعات وقطع كمبيوتر جديدة ومجددة ومستعملة مع ضمان وصيانة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1020;--navy2:#141B33;--ink:#121A33;--sub:#5D6785;--bg:#F3F5FB;--card:#fff;--line:#E1E5F0;
+  --blue:#2F6BFF;--vio:#7C4DFF;--cyan:#22D3EE;--green:#15803D;--greenbg:#E3F6EA;--amber:#B45309;--amberbg:#FEF3C7;--red:#B91C1C;--redbg:#FEE2E2;
+  --grad:linear-gradient(135deg,#2F6BFF,#7C4DFF);
+  --font:'IBM Plex Sans Arabic','Tajawal','Segoe UI',Tahoma,Arial,sans-serif;
+  --fh:'Cairo','IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.7;font-size:15px;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.3}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.ic{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic.sm{width:16px;height:16px}.ic.lg{width:28px;height:28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+bdi{unicode-bidi:isolate}
+
+/* notice + header */
+#notice .n{background:#FEF3C7;color:#78350F;font-size:13px;text-align:center;padding:6px 12px}
+.hdr{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+.topbar{background:#080C19;font-size:12.5px;color:#B8C0D8}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px}
+.hdr-main{display:flex;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--fh);font-weight:800;font-size:21px;direction:ltr;flex:none}
+.mark{width:36px;height:36px;border-radius:10px;background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:800;font-size:22px}
+.search{flex:1;position:relative;max-width:560px}
+.search input{width:100%;background:#1A2240;border:1px solid #2A3558;color:#fff;border-radius:12px;padding:11px 44px 11px 14px;font:inherit}
+.search input::placeholder{color:#8A93A8}
+.search button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#B8C0D8;padding:6px;display:grid}
+.sugg{position:absolute;top:calc(100% + 6px);right:0;left:0;background:#fff;color:var(--ink);border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.25);overflow:hidden;display:none;z-index:60}
+.sugg.on{display:block}
+.sugg a{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;font-size:14px;border-bottom:1px solid var(--line)}
+.sugg a:hover{background:var(--bg)}
+.hact{display:flex;gap:8px;margin-inline-start:auto}
+.ibtn{position:relative;width:44px;height:44px;border-radius:12px;background:#1A2240;border:0;color:#fff;display:grid;place-items:center}
+.ibtn .n{position:absolute;top:-4px;left:-4px;background:var(--grad);color:#fff;font-size:11px;font-weight:700;min-width:19px;height:19px;border-radius:10px;display:grid;place-items:center;padding:0 4px}
+.menu-btn{display:none}
+.nav{display:flex;gap:4px;padding-bottom:10px;overflow-x:auto;scrollbar-width:none}
+.nav a{padding:7px 14px;border-radius:999px;color:#C8CFE6;font-weight:600;font-size:14px;white-space:nowrap}
+.nav a:hover,.nav a.on{background:#1A2240;color:#fff}
+.scrim{position:fixed;inset:0;background:rgba(5,8,20,.55);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.scrim.on{opacity:1;pointer-events:auto}
+
+/* buttons / form */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 22px;font:700 15px var(--fh);background:var(--grad);color:#fff;transition:transform .12s,opacity .2s}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.alt{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.dark{background:var(--navy);color:#fff}
+.btn.wa{background:#128C4A;color:#fff}
+.btn.full{width:100%}.btn.sm{padding:8px 14px;font-size:13px}
+input,select,textarea{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+.field{margin-bottom:14px}
+.field .err{color:var(--red);font-size:13px;margin-top:4px;display:none}
+.field.bad .err{display:block}.field.bad input,.field.bad select,.field.bad textarea{border-color:var(--red)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* buyer account */
+.account-wrap{max-width:560px;margin:0 auto;padding:34px 14px 56px}
+.account-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 12px 34px rgba(11,16,32,.06)}
+.account-card h1{font-size:27px;margin-bottom:6px}.account-sub{color:var(--sub);margin-bottom:22px}
+.account-switch{display:flex;gap:8px;margin:0 0 20px}
+.account-switch a{flex:1;text-align:center;padding:9px;border-radius:10px;background:#EEF1FA;font-weight:700}
+.account-switch a.on{background:var(--navy);color:#fff}
+.account-msg{display:none;border-radius:10px;padding:10px 12px;margin:12px 0;font-size:13.5px}
+.account-msg.show{display:block}.account-msg.error{background:var(--redbg);color:var(--red)}
+.account-msg.success{background:var(--greenbg);color:var(--green)}
+.account-user{background:#F3F5FB;border:1px solid var(--line);padding:14px;border-radius:12px;margin:16px 0}
+.account-user p{margin:4px 0;color:var(--sub)}
+/* sections */
+main{min-height:60vh;outline:0}
+.sec{padding:44px 0}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sec-h h2{font-size:28px}.sec-h p{color:var(--sub)}
+.link{color:var(--blue);font-weight:700}
+.crumbs{font-size:13px;color:var(--sub);padding:16px 0 4px}
+.crumbs a:hover{color:var(--blue)}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(124,77,255,.5),transparent 65%);left:-120px;top:-160px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:52px;padding-bottom:56px}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:12px}
+.hero p.lead{color:#B8C0D8;font-size:17px;max-width:520px;margin-bottom:26px}
+.finder{background:#fff;color:var(--ink);border-radius:20px;padding:22px;max-width:560px}
+.finder h2{font-size:17px;margin-bottom:12px}
+.fbud{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.fbud b{font-family:var(--fh);font-size:40px;font-weight:800;direction:ltr;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fbud span{color:var(--sub)}
+input[type=range]{padding:0;border:0;accent-color:var(--blue);height:28px;background:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:13.5px}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.fres{background:var(--bg);border-radius:14px;padding:12px 14px;margin:12px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.fres small{color:var(--sub);display:block}
+.hero-art{display:grid;place-items:center}
+.hero-art svg{width:min(380px,100%);height:auto;filter:drop-shadow(0 30px 60px rgba(124,77,255,.4))}
+
+/* category tiles */
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:700;font-family:var(--fh);transition:border-color .2s,transform .2s}
+.tile:hover{border-color:var(--blue);transform:translateY(-2px)}
+.tile .ic{width:30px;height:30px;color:var(--blue)}
+.tile small{font:400 12.5px var(--font);color:var(--sub)}
+.tabs{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap}
+.tabs button{border:0;background:#E8ECF8;border-radius:10px;padding:9px 18px;font-weight:700}
+.tabs button.on{background:var(--navy);color:#fff}
+
+/* grid + cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.card-img{display:block;aspect-ratio:1/1;background:#EAEEF9;position:relative;overflow:hidden}
+.card-img img,.card-img svg{width:100%;height:100%;object-fit:cover}
+.card-img svg{padding:0}
+.tag{position:absolute;top:10px;right:10px;z-index:2;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.t-sale{background:var(--red);color:#fff}.t-ref{background:var(--greenbg);color:var(--green)}.t-used{background:var(--amberbg);color:var(--amber)}
+.card-b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card-brand{font-size:12px;color:var(--sub)}
+.card h3{font-size:15.5px;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.card-spec{font-size:12.5px;color:var(--sub);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-f{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:8px}
+.price{font:800 17px var(--fh)}
+.price s{display:block;font:400 12px var(--font);color:var(--sub)}
+.add{width:40px;height:40px;border-radius:10px;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;transition:background .2s}
+.add:hover{background:var(--blue)}.add[disabled]{opacity:.35}
+.oos{font-size:12px;color:var(--red);font-weight:600}
+
+/* trust */
+.trust{background:#fff;border-block:1px solid var(--line)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tcard{display:flex;gap:14px;align-items:start}
+.tcard .ic{width:34px;height:34px;color:var(--blue)}
+.tcard h3{font-size:17px;margin-bottom:2px}.tcard p{color:var(--sub);font-size:14px}
+table.tb{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tb th,.tb td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);font-size:14.5px}
+.tb th{background:#EEF1FA;font-family:var(--fh)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.steps li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center;font-weight:600;font-size:13.5px}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;margin:0 auto 8px;border-radius:50%;background:var(--grad);color:#fff;font-weight:700}
+.cta-band{background:var(--navy);color:#fff;border-radius:20px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.cta-band p{color:#B8C0D8}
+
+/* shop */
+.shop{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:start;padding-bottom:50px}
+.side{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;position:sticky;top:130px}
+.side h3{font-size:15px;margin:14px 0 8px}.side h3:first-child{margin-top:0}
+.side a.f{display:flex;justify-content:space-between;padding:6px 8px;border-radius:8px;font-size:14px}
+.side a.f.on{background:#E8EEFF;color:var(--blue);font-weight:700}
+.side a.f:hover{background:var(--bg)}
+.side label.ck{display:flex;gap:8px;align-items:center;font-weight:500;margin:4px 0}
+.side label.ck input{width:auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.bar select{width:auto}
+.fbtn{display:none}
+.empty{text-align:center;padding:60px 20px;background:#fff;border:1px dashed var(--line);border-radius:14px;color:var(--sub)}
+
+/* product */
+.pdp{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;padding:10px 0 30px}
+.gal-main{aspect-ratio:1/1;background:#EAEEF9;border-radius:16px;overflow:hidden;display:grid;place-items:center}
+.gal-main img,.gal-main svg{width:100%;height:100%;object-fit:contain}
+.gal-main svg{padding:0}
+.thumbs{display:flex;gap:8px;margin-top:10px}
+.thumbs button{width:70px;height:70px;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#EAEEF9;padding:0}
+.thumbs button.on{border-color:var(--blue)}.thumbs img{width:100%;height:100%;object-fit:cover}
+.pdp h1{font-size:28px;margin:6px 0}
+.pprice{font:800 32px var(--fh);margin:10px 0}
+.pprice s{font:400 16px var(--font);color:var(--sub);margin-inline-start:10px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.bd{display:inline-flex;gap:6px;align-items:center;background:#EEF1FA;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.bd.g{background:var(--greenbg);color:var(--green)}.bd.a{background:var(--amberbg);color:var(--amber)}
+.buy{display:flex;gap:10px;align-items:center;margin:16px 0;flex-wrap:wrap}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+.qty button{width:38px;height:42px;border:0;background:none;display:grid;place-items:center}
+.qty span{min-width:30px;text-align:center;font-weight:700}
+.tabs2{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:18px 0 0;overflow-x:auto}
+.tabs2 button{border:0;background:none;padding:10px 18px;font-weight:700;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs2 button.on{border-color:var(--blue);color:var(--blue)}
+.tabp{background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;padding:8px 18px}
+.kv{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.kv:last-child{border:0}.kv span:first-child{color:var(--sub)}.kv span:last-child{font-weight:600;text-align:left}
+.plist a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.plist a:hover{color:var(--blue)}
+.sticky-buy{display:none}
+
+/* cart/checkout */
+.two{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start;padding:20px 0 50px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.line{display:grid;grid-template-columns:84px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.line:last-child{border:0}
+.line .th{width:84px;height:84px;border-radius:10px;background:#EAEEF9;overflow:hidden}
+.line .th img,.line .th svg{width:100%;height:100%;object-fit:cover}.line .th svg{padding:0}
+.line small{color:var(--sub);display:block;font-size:12.5px}
+.sum .kv span:last-child{font-weight:700}
+.sum .tot{font:800 20px var(--fh)}
+.pay{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-weight:600;cursor:pointer}
+.pay input{width:auto}.pay:has(input:checked){border-color:var(--blue);background:#F1F5FF}
+.note{background:#EEF3FF;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#27407F}
+.ok{width:84px;height:84px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;margin:0 auto 14px}
+.ok .ic{width:44px;height:44px;stroke-width:2.4}
+
+/* builder */
+.bld{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start;padding:16px 0 50px}
+.slot{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.slot label{margin-bottom:6px}
+.slot .opt{color:var(--sub);font-weight:400}
+.slot .pp{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-top:6px}
+.chk{border-radius:10px;padding:8px 12px;font-size:13.5px;margin:6px 0;display:flex;gap:8px;align-items:start}
+.chk.e{background:var(--redbg);color:var(--red)}.chk.w{background:var(--amberbg);color:var(--amber)}.chk.o{background:var(--greenbg);color:var(--green)}.chk.m{background:#EEF1FA;color:var(--sub)}
+.sticky{position:sticky;top:130px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
+summary{font-weight:700;cursor:pointer}details p{margin-top:8px;color:var(--sub)}
+
+/* footer */
+.ftr{background:var(--navy);color:#B8C0D8;margin-top:30px;padding:40px 0 20px}
+.ftr .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.ftr h4{color:#fff;margin-bottom:10px;font-size:16px}
+.ftr a{display:block;padding:3px 0}.ftr a:hover{color:#fff}
+.copy{border-top:1px solid #1E2748;margin-top:26px;padding-top:16px;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(30px);background:var(--navy);color:#fff;padding:12px 20px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.on{opacity:1;transform:translateX(-50%)}
+
+/* ===== tablet / mobile ===== */
+@media (max-width:1000px){
+  .hero .wrap{grid-template-columns:1fr}.hero-art{display:none}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .bld,.two{grid-template-columns:1fr}.sticky{position:static}
+  .ftr .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:14.5px}
+  .wrap{padding:0 14px}
+  .topbar{display:none}
+  .hdr-main{flex-wrap:wrap;gap:10px;padding-top:10px;padding-bottom:10px}
+  .menu-btn{display:grid}
+  .search{order:3;flex-basis:100%;max-width:none}
+  .hact{margin-inline-start:auto}
+  .nav{position:fixed;top:0;bottom:0;right:0;width:78%;max-width:320px;background:var(--navy);flex-direction:column;padding:70px 14px 20px;z-index:80;transform:translateX(105%);transition:transform .28s;overflow:auto;gap:2px;border-radius:0}
+  .nav.on{transform:none}
+  .nav a{border-radius:10px;padding:12px 14px;font-size:16px}
+  .sec{padding:30px 0}.sec-h h2{font-size:23px}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .card-b{padding:10px}.card h3{font-size:14px}.price{font-size:15px}.add{width:36px;height:36px}
+  .cols3{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .shop{grid-template-columns:1fr}
+  .side{display:none;position:fixed;inset:0;z-index:85;border-radius:0;overflow:auto;top:0;padding:60px 18px 90px}
+  .side.on{display:block}
+  .side .x{position:absolute;top:14px;left:14px}
+  .fbtn{display:inline-flex}
+  .pdp{grid-template-columns:1fr;gap:18px}
+  .pdp h1{font-size:23px}.pprice{font-size:27px}
+  .row2{grid-template-columns:1fr}
+  .line{grid-template-columns:70px 1fr}.line .th{width:70px;height:70px}.line>div:last-child{grid-column:1/-1}
+  .ftr .cols{grid-template-columns:1fr}
+  .sticky-buy{display:flex;position:fixed;bottom:0;right:0;left:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px;align-items:center;z-index:40}
+  .sticky-buy .price{flex:1}
+  .has-sticky{padding-bottom:76px}
+  .cta-band{padding:22px}
+  .tb th,.tb td{padding:9px 8px;font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient></defs>
+  <symbol id="i-tower" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 7h4M12 17h.01"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 3.5-6 8-6s7.2 2 8 6"/></symbol><symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h5l3 3v4h-8z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L11 20a2.1 2.1 0 0 1-3-3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 8v6l-4-2v-4z"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-tune" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+</svg>
+
+<div id="notice"></div>
+<header class="hdr" id="hdr"></header>
+<main id="main" tabindex="-1"></main>
+<footer class="ftr" id="footer"></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ==========================================================================
+   Nuvostack – بيانات المتجر
+   هذا الملف هو المكان الوحيد الذي تعدّل فيه المنتجات والإعدادات.
+   كل المنتجات والأسعار هنا أمثلة تجريبية، استبدلها ببياناتك الحقيقية.
+
+   لإضافة منتج: انسخ أي منتج مشابه وغيّر القيم.
+   لإضافة صورة: ضع الملف داخل  images/products/  ثم اكتب مساره في images
+   مثال:  images: ['images/products/ryzen-5-7600.jpg']
+   إذا تركت images فارغة يظهر رسم تلقائي بدل الصورة.
+
+   حقول المنتج:
+     id        معرّف فريد بالإنجليزي بدون مسافات
+     name      الاسم
+     brand     الماركة (تظهر في الفلتر)
+     cat       builds (تجميعات) | parts (قطع) | refurb (مجدد) | used (مستعمل)
+     sub       للقطع فقط: cpu mb ram gpu ssd psu case cooler monitor acc
+     tier      للتجميعات فقط: eco | mid | high
+     use       للتجميعات: gaming | creator | office
+     price     السعر بالريال (للتجميعات يُحسب تلقائياً من القطع إذا كتبت parts)
+     oldPrice  السعر قبل الخصم (اختياري)
+     stock     الكمية المتوفرة (0 = غير متوفر)
+     warranty  نص الضمان
+     specs     المواصفات { 'الاسم': 'القيمة' }
+     compat    خصائص التوافق لأداة تصميم التجميعة (للقطع فقط)
+     parts     للتجميعات: قائمة معرّفات القطع
+     grade     للمجدد والمستعمل: A أو B أو C
+     inspection قائمة بنود الفحص التي تظهر للعميل في المجدد والمستعمل
+   ========================================================================== */
+
+window.STORE = {
+  settings: {
+    name: 'Nuvostack',
+    tagline: 'تجميعات وقطع كمبيوتر بضمان',
+    whatsapp: '966500000000',          // رقمك بصيغة دولية بدون + وبدون أصفار
+    email: 'hello@example.com',
+    city: 'الرياض',
+    demoNotice: true,                  // غيّرها إلى false لإخفاء شريط (متجر تجريبي)
+    currency: 'ر.س',
+    vat: 0.15,                         // الضريبة (الأسعار شاملة الضريبة)
+    assemblyFee: 150,                  // رسوم التجميع والاختبار
+    shipping: { flat: 49, freeOver: 3000 },
+    coupons: { NUVO10: { type: 'percent', value: 10, label: 'خصم 10%' } },
+    checkoutNote: 'المتجر ثابت بدون بوابة دفع: يُسجَّل طلبك هنا ثم يُؤكَّد ويُدفع عبر واتساب أو التحويل.',
+    warranty: [
+      { type: 'جديد', term: 'ضمان الوكيل أو المورد', note: 'يتولى المتجر المتابعة مع الوكيل عنك.' },
+      { type: 'تجميعات المتجر', term: 'ضمان على التجميع والتركيب', note: 'يغطي مشاكل التركيب والتوافق، وكل قطعة بضمان وكيلها.' },
+      { type: 'مجدد', term: 'من 3 إلى 6 أشهر', note: 'ضمان المتجر مع إمكانية التمديد.' },
+      { type: 'مستعمل', term: 'من 7 إلى 30 يوماً', note: 'فترة فحص واستبدال تحميك من العيوب الخفية.' }
+    ]
+  },
+
+  categories: [
+    { id: 'builds', name: 'تجميعات', icon: 'tower', desc: 'أجهزة جاهزة مجمّعة ومختبرة' },
+    { id: 'parts', name: 'قطع', icon: 'chip', desc: 'معالجات وكروت ولوحات وغيرها' },
+    { id: 'refurb', name: 'مجدد', icon: 'refresh', desc: 'مفحوص ومجدد بضمان أطول' },
+    { id: 'used', name: 'مستعمل', icon: 'tag', desc: 'مفحوص بوصف صادق للحالة' }
+  ],
+  subs: [
+    { id: 'cpu', name: 'معالجات' }, { id: 'mb', name: 'لوحات أم' }, { id: 'ram', name: 'رامات' },
+    { id: 'gpu', name: 'كروت شاشة' }, { id: 'ssd', name: 'تخزين' }, { id: 'psu', name: 'مزودات طاقة' },
+    { id: 'case', name: 'علب' }, { id: 'cooler', name: 'تبريد' }, { id: 'monitor', name: 'شاشات' },
+    { id: 'acc', name: 'ملحقات' }
+  ],
+  tiers: [ { id: 'eco', name: 'اقتصادية' }, { id: 'mid', name: 'متوسطة' }, { id: 'high', name: 'عالية' } ],
+  uses: [ { id: 'gaming', name: 'ألعاب' }, { id: 'creator', name: 'مونتاج وتصميم' }, { id: 'office', name: 'دراسة ومكتب' } ],
+
+  products: [
+    /* ------------------------------ معالجات ------------------------------ */
+    { id: 'cpu-i3-12100', name: 'Intel Core i3-12100', brand: 'Intel', cat: 'parts', sub: 'cpu', price: 399, stock: 14, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الأنوية / الخيوط': '4 / 8', 'السرعة': 'حتى 4.3 GHz', 'المقبس': 'LGA1700', 'كرت مدمج': 'نعم', 'TDP': '60W' },
+      compat: { socket: 'LGA1700', tdp: 60, igpu: true, stockCooler: true } },
+    { id: 'cpu-r5-5600', name: 'AMD Ryzen 5 5600', brand: 'AMD', cat: 'parts', sub: 'cpu', price: 499, stock: 20, warranty: 'ضمان الوكيل 3 سنوات', images: [], featured: true,
+      specs: { 'الأنوية / الخيوط': '6 / 12', 'السرعة': 'حتى 4.4 GHz', 'المقبس': 'AM4', 'كرت مدمج': 'لا', 'TDP': '65W' },
+      compat: { socket: 'AM4', tdp: 65, igpu: false, stockCooler: true } },
+    { id: 'cpu-r5-7600', name: 'AMD Ryzen 5 7600', brand: 'AMD', cat: 'parts', sub: 'cpu', price: 849, stock: 16, warranty: 'ضمان الوكيل 3 سنوات', images: [], featured: true,
+      specs: { 'الأنوية / الخيوط': '6 / 12', 'السرعة': 'حتى 5.1 GHz', 'المقبس': 'AM5', 'كرت مدمج': 'نعم', 'TDP': '65W' },
+      compat: { socket: 'AM5', tdp: 65, igpu: true, stockCooler: true } },
+    { id: 'cpu-r7-7700', name: 'AMD Ryzen 7 7700', brand: 'AMD', cat: 'parts', sub: 'cpu', price: 1099, stock: 9, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الأنوية / الخيوط': '8 / 16', 'السرعة': 'حتى 5.3 GHz', 'المقبس': 'AM5', 'كرت مدمج': 'نعم', 'TDP': '65W' },
+      compat: { socket: 'AM5', tdp: 65, igpu: true, stockCooler: true } },
+    { id: 'cpu-i5-13400f', name: 'Intel Core i5-13400F', brand: 'Intel', cat: 'parts', sub: 'cpu', price: 749, stock: 11, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الأنوية / الخيوط': '10 / 16', 'السرعة': 'حتى 4.6 GHz', 'المقبس': 'LGA1700', 'كرت مدمج': 'لا', 'TDP': '65W' },
+      compat: { socket: 'LGA1700', tdp: 65, igpu: false, stockCooler: true } },
+    { id: 'cpu-r7-7800x3d', name: 'AMD Ryzen 7 7800X3D', brand: 'AMD', cat: 'parts', sub: 'cpu', price: 1649, stock: 6, warranty: 'ضمان الوكيل 3 سنوات', images: [], featured: true,
+      specs: { 'الأنوية / الخيوط': '8 / 16', 'السرعة': 'حتى 5.0 GHz', 'المقبس': 'AM5', 'كرت مدمج': 'نعم', 'TDP': '120W', 'ملاحظة': 'بدون مبرد مرفق' },
+      compat: { socket: 'AM5', tdp: 120, igpu: true, stockCooler: false } },
+    { id: 'cpu-i7-14700k', name: 'Intel Core i7-14700K', brand: 'Intel', cat: 'parts', sub: 'cpu', price: 1749, stock: 5, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الأنوية / الخيوط': '20 / 28', 'السرعة': 'حتى 5.6 GHz', 'المقبس': 'LGA1700', 'كرت مدمج': 'نعم', 'TDP': '125W', 'ملاحظة': 'بدون مبرد مرفق' },
+      compat: { socket: 'LGA1700', tdp: 125, igpu: true, stockCooler: false } },
+
+    /* ------------------------------ لوحات أم ------------------------------ */
+    { id: 'mb-h610m', name: 'MSI PRO H610M-E DDR4', brand: 'MSI', cat: 'parts', sub: 'mb', price: 349, stock: 10, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'المقبس': 'LGA1700', 'نوع الرام': 'DDR4', 'الحجم': 'Micro-ATX', 'الشرائح': 'H610' },
+      compat: { socket: 'LGA1700', ramType: 'DDR4', formFactor: 'mATX' } },
+    { id: 'mb-b550m', name: 'Gigabyte B550M DS3H', brand: 'Gigabyte', cat: 'parts', sub: 'mb', price: 399, stock: 12, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'المقبس': 'AM4', 'نوع الرام': 'DDR4', 'الحجم': 'Micro-ATX', 'الشرائح': 'B550' },
+      compat: { socket: 'AM4', ramType: 'DDR4', formFactor: 'mATX' } },
+    { id: 'mb-b650m', name: 'MSI PRO B650M-P', brand: 'MSI', cat: 'parts', sub: 'mb', price: 599, stock: 13, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'المقبس': 'AM5', 'نوع الرام': 'DDR5', 'الحجم': 'Micro-ATX', 'الشرائح': 'B650' },
+      compat: { socket: 'AM5', ramType: 'DDR5', formFactor: 'mATX' } },
+    { id: 'mb-b650-atx', name: 'Gigabyte B650 AORUS ELITE AX', brand: 'Gigabyte', cat: 'parts', sub: 'mb', price: 849, stock: 8, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'المقبس': 'AM5', 'نوع الرام': 'DDR5', 'الحجم': 'ATX', 'الشرائح': 'B650', 'واي فاي': 'نعم' },
+      compat: { socket: 'AM5', ramType: 'DDR5', formFactor: 'ATX' } },
+    { id: 'mb-z790', name: 'ASUS TUF GAMING Z790-PLUS WIFI', brand: 'ASUS', cat: 'parts', sub: 'mb', price: 1199, stock: 5, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'المقبس': 'LGA1700', 'نوع الرام': 'DDR5', 'الحجم': 'ATX', 'الشرائح': 'Z790', 'واي فاي': 'نعم' },
+      compat: { socket: 'LGA1700', ramType: 'DDR5', formFactor: 'ATX' } },
+
+    /* -------------------------------- رامات -------------------------------- */
+    { id: 'ram-d4-16', name: 'Kingston FURY Beast 16GB (2x8) DDR4-3200', brand: 'Kingston', cat: 'parts', sub: 'ram', price: 139, stock: 30, warranty: 'ضمان محدود مدى الحياة', images: [],
+      specs: { 'السعة': '16GB (2x8)', 'النوع': 'DDR4', 'السرعة': '3200 MHz' }, compat: { type: 'DDR4', size: 16 } },
+    { id: 'ram-d5-16', name: 'Kingston FURY Beast 16GB (2x8) DDR5-5600', brand: 'Kingston', cat: 'parts', sub: 'ram', price: 219, stock: 25, warranty: 'ضمان محدود مدى الحياة', images: [],
+      specs: { 'السعة': '16GB (2x8)', 'النوع': 'DDR5', 'السرعة': '5600 MHz' }, compat: { type: 'DDR5', size: 16 } },
+    { id: 'ram-d5-32', name: 'Kingston FURY Beast 32GB (2x16) DDR5-5600', brand: 'Kingston', cat: 'parts', sub: 'ram', price: 389, stock: 18, warranty: 'ضمان محدود مدى الحياة', images: [],
+      specs: { 'السعة': '32GB (2x16)', 'النوع': 'DDR5', 'السرعة': '5600 MHz' }, compat: { type: 'DDR5', size: 32 } },
+    { id: 'ram-d5-32-6000', name: 'G.SKILL Trident Z5 RGB 32GB (2x16) DDR5-6000', brand: 'G.SKILL', cat: 'parts', sub: 'ram', price: 499, stock: 10, warranty: 'ضمان محدود مدى الحياة', images: [],
+      specs: { 'السعة': '32GB (2x16)', 'النوع': 'DDR5', 'السرعة': '6000 MHz', 'إضاءة': 'RGB' }, compat: { type: 'DDR5', size: 32 } },
+
+    /* ------------------------------ كروت الشاشة ------------------------------ */
+    { id: 'gpu-rx6600', name: 'Sapphire PULSE Radeon RX 6600 8GB', brand: 'Sapphire', cat: 'parts', sub: 'gpu', price: 799, stock: 9, warranty: 'ضمان الوكيل سنتان', images: [],
+      specs: { 'الذاكرة': '8GB GDDR6', 'استهلاك الكرت': '132W', 'الطول': '240 مم' }, compat: { tdp: 132, length: 240 } },
+    { id: 'gpu-rtx4060', name: 'MSI GeForce RTX 4060 VENTUS 2X 8G', brand: 'MSI', cat: 'parts', sub: 'gpu', price: 1099, stock: 15, warranty: 'ضمان الوكيل 3 سنوات', images: [], featured: true,
+      specs: { 'الذاكرة': '8GB GDDR6', 'استهلاك الكرت': '115W', 'الطول': '199 مم', 'DLSS': 'نعم' }, compat: { tdp: 115, length: 199 } },
+    { id: 'gpu-rtx4060ti', name: 'Gigabyte GeForce RTX 4060 Ti EAGLE OC 8G', brand: 'Gigabyte', cat: 'parts', sub: 'gpu', price: 1549, stock: 7, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الذاكرة': '8GB GDDR6', 'استهلاك الكرت': '160W', 'الطول': '272 مم', 'DLSS': 'نعم' }, compat: { tdp: 160, length: 272 } },
+    { id: 'gpu-rx7800xt', name: 'Sapphire PULSE Radeon RX 7800 XT 16GB', brand: 'Sapphire', cat: 'parts', sub: 'gpu', price: 2149, stock: 4, warranty: 'ضمان الوكيل سنتان', images: [],
+      specs: { 'الذاكرة': '16GB GDDR6', 'استهلاك الكرت': '263W', 'الطول': '280 مم' }, compat: { tdp: 263, length: 280 } },
+    { id: 'gpu-rtx4070s', name: 'ASUS DUAL GeForce RTX 4070 SUPER 12GB', brand: 'ASUS', cat: 'parts', sub: 'gpu', price: 2549, stock: 6, warranty: 'ضمان الوكيل 3 سنوات', images: [], featured: true,
+      specs: { 'الذاكرة': '12GB GDDR6X', 'استهلاك الكرت': '220W', 'الطول': '267 مم', 'DLSS': 'نعم' }, compat: { tdp: 220, length: 267 } },
+    { id: 'gpu-rtx4080s', name: 'MSI GeForce RTX 4080 SUPER 16G VENTUS 3X', brand: 'MSI', cat: 'parts', sub: 'gpu', price: 4399, stock: 3, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الذاكرة': '16GB GDDR6X', 'استهلاك الكرت': '320W', 'الطول': '322 مم', 'DLSS': 'نعم' }, compat: { tdp: 320, length: 322 } },
+
+    /* -------------------------------- التخزين -------------------------------- */
+    { id: 'ssd-sn580-1', name: 'WD Blue SN580 1TB NVMe', brand: 'Western Digital', cat: 'parts', sub: 'ssd', price: 249, stock: 40, warranty: 'ضمان 5 سنوات', images: [],
+      specs: { 'السعة': '1TB', 'النوع': 'NVMe PCIe 4.0', 'سرعة القراءة': 'حتى 4150 MB/s' }, compat: { size: 1 } },
+    { id: 'ssd-990evo-1', name: 'Samsung 990 EVO 1TB NVMe', brand: 'Samsung', cat: 'parts', sub: 'ssd', price: 299, stock: 22, warranty: 'ضمان 5 سنوات', images: [],
+      specs: { 'السعة': '1TB', 'النوع': 'NVMe', 'سرعة القراءة': 'حتى 5000 MB/s' }, compat: { size: 1 } },
+    { id: 'ssd-p3plus-2', name: 'Crucial P3 Plus 2TB NVMe', brand: 'Crucial', cat: 'parts', sub: 'ssd', price: 449, stock: 14, warranty: 'ضمان 5 سنوات', images: [],
+      specs: { 'السعة': '2TB', 'النوع': 'NVMe PCIe 4.0', 'سرعة القراءة': 'حتى 5000 MB/s' }, compat: { size: 2 } },
+    { id: 'hdd-barracuda-2', name: 'Seagate BarraCuda 2TB HDD', brand: 'Seagate', cat: 'parts', sub: 'ssd', price: 229, stock: 18, warranty: 'ضمان سنتان', images: [],
+      specs: { 'السعة': '2TB', 'النوع': 'HDD 7200 RPM', 'الواجهة': 'SATA III' }, compat: { size: 2 } },
+
+    /* ---------------------------- مزودات الطاقة ---------------------------- */
+    { id: 'psu-mwe550', name: 'Cooler Master MWE 550 Bronze V2', brand: 'Cooler Master', cat: 'parts', sub: 'psu', price: 199, stock: 20, warranty: 'ضمان 5 سنوات', images: [],
+      specs: { 'القدرة': '550W', 'الكفاءة': '80 Plus Bronze' }, compat: { watts: 550 } },
+    { id: 'psu-cx650', name: 'Corsair CX650 80 Plus Bronze', brand: 'Corsair', cat: 'parts', sub: 'psu', price: 279, stock: 16, warranty: 'ضمان 5 سنوات', images: [],
+      specs: { 'القدرة': '650W', 'الكفاءة': '80 Plus Bronze' }, compat: { watts: 650 } },
+    { id: 'psu-a750bn', name: 'MSI MAG A750BN 80 Plus Bronze', brand: 'MSI', cat: 'parts', sub: 'psu', price: 349, stock: 12, warranty: 'ضمان 5 سنوات', images: [],
+      specs: { 'القدرة': '750W', 'الكفاءة': '80 Plus Bronze' }, compat: { watts: 750 } },
+    { id: 'psu-rm850e', name: 'Corsair RM850e 80 Plus Gold', brand: 'Corsair', cat: 'parts', sub: 'psu', price: 549, stock: 8, warranty: 'ضمان 7 سنوات', images: [],
+      specs: { 'القدرة': '850W', 'الكفاءة': '80 Plus Gold', 'الكيابل': 'قابلة للفك' }, compat: { watts: 850 } },
+
+    /* ---------------------------------- العلب ---------------------------------- */
+    { id: 'case-q300l', name: 'Cooler Master MasterBox Q300L', brand: 'Cooler Master', cat: 'parts', sub: 'case', price: 229, stock: 14, warranty: 'ضمان سنتان', images: [],
+      specs: { 'الحجم': 'Micro-ATX', 'أقصى طول للكرت': '360 مم', 'أقصى ارتفاع للمبرد': '159 مم' },
+      compat: { formFactors: ['mATX', 'ITX'], maxGpuLength: 360, maxCoolerHeight: 159, radiators: [] } },
+    { id: 'case-h5flow', name: 'NZXT H5 Flow', brand: 'NZXT', cat: 'parts', sub: 'case', price: 399, stock: 10, warranty: 'ضمان سنتان', images: [], featured: true,
+      specs: { 'الحجم': 'ATX Mid Tower', 'أقصى طول للكرت': '365 مم', 'أقصى ارتفاع للمبرد': '165 مم', 'رادياتر': '240 / 280' },
+      compat: { formFactors: ['ATX', 'mATX', 'ITX'], maxGpuLength: 365, maxCoolerHeight: 165, radiators: [240, 280] } },
+    { id: 'case-lancool216', name: 'Lian Li LANCOOL 216', brand: 'Lian Li', cat: 'parts', sub: 'case', price: 499, stock: 7, warranty: 'ضمان سنتان', images: [],
+      specs: { 'الحجم': 'ATX Mid Tower', 'أقصى طول للكرت': '392 مم', 'أقصى ارتفاع للمبرد': '180 مم', 'رادياتر': '240 / 360' },
+      compat: { formFactors: ['ATX', 'mATX', 'ITX'], maxGpuLength: 392, maxCoolerHeight: 180, radiators: [240, 360] } },
+
+    /* --------------------------------- التبريد --------------------------------- */
+    { id: 'cool-ak400', name: 'DeepCool AK400', brand: 'DeepCool', cat: 'parts', sub: 'cooler', price: 119, stock: 25, warranty: 'ضمان سنتان', images: [],
+      specs: { 'النوع': 'مبرد هوائي', 'الارتفاع': '155 مم', 'الدعم': 'AM4 / AM5 / LGA1700' },
+      compat: { type: 'air', height: 155, sockets: ['AM4', 'AM5', 'LGA1700'] } },
+    { id: 'cool-pa120', name: 'Thermalright Peerless Assassin 120 SE', brand: 'Thermalright', cat: 'parts', sub: 'cooler', price: 99, stock: 20, warranty: 'ضمان سنتان', images: [],
+      specs: { 'النوع': 'مبرد هوائي مزدوج', 'الارتفاع': '155 مم', 'الدعم': 'AM4 / AM5 / LGA1700' },
+      compat: { type: 'air', height: 155, sockets: ['AM4', 'AM5', 'LGA1700'] } },
+    { id: 'cool-lf2-240', name: 'Arctic Liquid Freezer II 240', brand: 'Arctic', cat: 'parts', sub: 'cooler', price: 349, stock: 9, warranty: 'ضمان 6 سنوات', images: [],
+      specs: { 'النوع': 'مبرد مائي AIO', 'الرادياتر': '240 مم', 'الدعم': 'AM4 / AM5 / LGA1700' },
+      compat: { type: 'aio', radiator: 240, sockets: ['AM4', 'AM5', 'LGA1700'] } },
+    { id: 'cool-lf3-360', name: 'Arctic Liquid Freezer III 360', brand: 'Arctic', cat: 'parts', sub: 'cooler', price: 549, stock: 6, warranty: 'ضمان 6 سنوات', images: [],
+      specs: { 'النوع': 'مبرد مائي AIO', 'الرادياتر': '360 مم', 'الدعم': 'AM4 / AM5 / LGA1700' },
+      compat: { type: 'aio', radiator: 360, sockets: ['AM4', 'AM5', 'LGA1700'] } },
+
+    /* ---------------------------------- الشاشات ---------------------------------- */
+    { id: 'mon-24g2sp', name: 'AOC 24G2SP 24" 165Hz', brand: 'AOC', cat: 'parts', sub: 'monitor', price: 599, oldPrice: 679, stock: 11, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الحجم': '24 بوصة', 'الدقة': '1920×1080', 'معدل التحديث': '165Hz', 'اللوحة': 'IPS' } },
+    { id: 'mon-27gp850', name: 'LG UltraGear 27GP850 27" 165Hz', brand: 'LG', cat: 'parts', sub: 'monitor', price: 1399, stock: 5, warranty: 'ضمان الوكيل 3 سنوات', images: [],
+      specs: { 'الحجم': '27 بوصة', 'الدقة': '2560×1440', 'معدل التحديث': '165Hz', 'اللوحة': 'Nano IPS' } },
+
+    /* ---------------------------------- ملحقات ---------------------------------- */
+    { id: 'acc-g502', name: 'Logitech G502 HERO ماوس ألعاب', brand: 'Logitech', cat: 'parts', sub: 'acc', price: 229, stock: 20, warranty: 'ضمان سنتان', images: [],
+      specs: { 'الحساسية': 'حتى 25,600 DPI', 'الأزرار': '11 زر قابل للبرمجة' } },
+    { id: 'acc-cloud3', name: 'HyperX Cloud III سماعة ألعاب', brand: 'HyperX', cat: 'parts', sub: 'acc', price: 449, stock: 9, warranty: 'ضمان سنتان', images: [],
+      specs: { 'النوع': 'سماعة سلكية بمايك', 'الاتصال': '3.5 مم / USB' } },
+
+    /* ---------------------------------- مجدد ---------------------------------- */
+    { id: 'ref-rtx2060', name: 'Palit GeForce RTX 2060 6GB (مجدد)', brand: 'Palit', cat: 'refurb', sub: 'gpu', grade: 'A', price: 649, oldPrice: 899, stock: 3, warranty: 'ضمان المتجر 6 أشهر', images: [],
+      specs: { 'الذاكرة': '6GB GDDR6', 'الحالة': 'درجة A – مجدد', 'الاستهلاك': '160W' },
+      inspection: ['فحص بصري وتنظيف كامل', 'تغيير المعجون الحراري والواقيات', 'اختبار ضغط 60 دقيقة', 'اختبار ذاكرة الفيديو', 'اختبار المراوح والمخارج', 'تصوير وتوثيق قبل البيع'] },
+    { id: 'ref-revive-9400f', name: 'تجميعة Nuvo Revive – i5-9400F + GTX 1660 Super (مجددة)', brand: 'Nuvostack', cat: 'refurb', sub: 'build', grade: 'A', price: 1990, oldPrice: 2490, stock: 2, warranty: 'ضمان المتجر 6 أشهر', images: [],
+      specs: { 'المعالج': 'Intel Core i5-9400F', 'كرت الشاشة': 'GTX 1660 Super 6GB', 'الرامات': '16GB DDR4', 'التخزين': '512GB SSD', 'الحالة': 'درجة A – مجددة' },
+      inspection: ['فك وتنظيف داخلي كامل', 'تغيير المعجون وفحص المراوح', 'اختبار ضغط للمعالج والكرت', 'تثبيت ويندوز وتعريفات نظيفة', 'تقرير حرارة وأداء'] },
+
+    /* --------------------------------- مستعمل --------------------------------- */
+    { id: 'used-gtx1070', name: 'كرت GTX 1070 8GB (مستعمل)', brand: 'NVIDIA', cat: 'used', sub: 'gpu', grade: 'B', price: 349, stock: 2, warranty: 'فحص واستبدال 14 يوماً', images: [],
+      specs: { 'الذاكرة': '8GB GDDR5', 'الحالة': 'درجة B – آثار استخدام خفيفة' },
+      inspection: ['تحقق من هوية البائع والرقم التسلسلي', 'اختبار ضغط 30 دقيقة', 'فحص بصري وتنظيف'] },
+    { id: 'used-ram-d4', name: 'رامات DDR4 16GB (2x8) 3000MHz (مستعملة)', brand: 'متنوع', cat: 'used', sub: 'ram', grade: 'A', price: 129, stock: 4, warranty: 'فحص واستبدال 14 يوماً', images: [],
+      specs: { 'السعة': '16GB (2x8)', 'النوع': 'DDR4', 'الحالة': 'درجة A' },
+      inspection: ['اختبار MemTest كامل', 'فحص بصري للشرائح'] },
+    { id: 'used-p2419h', name: 'شاشة Dell P2419H 24" IPS (مستعملة)', brand: 'Dell', cat: 'used', sub: 'monitor', grade: 'A', price: 279, stock: 3, warranty: 'فحص واستبدال 14 يوماً', images: [],
+      specs: { 'الحجم': '24 بوصة', 'الدقة': '1920×1080', 'اللوحة': 'IPS', 'الحالة': 'درجة A' },
+      inspection: ['فحص نقاط ميتة', 'اختبار الألوان والإضاءة', 'تأكد من الكيابل والقاعدة'] },
+
+    /* ------------------------------ التجميعات الجاهزة ------------------------------ */
+    { id: 'build-office', name: 'Nuvo Office', cat: 'builds', tier: 'eco', use: ['office'], brand: 'Nuvostack', discount: 0.03, stock: 5, warranty: 'ضمان المتجر على التجميع + ضمان الوكيل لكل قطعة', images: [], featured: true,
+      desc: 'جهاز مكتبي هادئ وسريع للدراسة والأعمال اليومية، بدون كرت شاشة منفصل.',
+      highlights: ['مناسب للدراسة والمكتب', 'استهلاك طاقة منخفض', 'جاهز للتشغيل بعد الاختبار'],
+      parts: ['cpu-i3-12100', 'mb-h610m', 'ram-d4-16', 'ssd-sn580-1', 'psu-mwe550', 'case-q300l'] },
+    { id: 'build-start', name: 'Nuvo Start', cat: 'builds', tier: 'eco', use: ['gaming'], brand: 'Nuvostack', discount: 0.03, stock: 4, warranty: 'ضمان المتجر على التجميع + ضمان الوكيل لكل قطعة', images: [], featured: true,
+      desc: 'أفضل أداء بأقل تكلفة لألعاب 1080p بإعدادات متوسطة.',
+      highlights: ['ألعاب 1080p', 'قابل للترقية لاحقاً (AM4)', 'اختبار ضغط وتقرير حرارة'],
+      parts: ['cpu-r5-5600', 'mb-b550m', 'ram-d4-16', 'gpu-rx6600', 'ssd-sn580-1', 'psu-mwe550', 'case-q300l'] },
+    { id: 'build-core', name: 'Nuvo Core', cat: 'builds', tier: 'mid', use: ['gaming', 'creator'], brand: 'Nuvostack', discount: 0.03, stock: 4, warranty: 'ضمان المتجر على التجميع + ضمان الوكيل لكل قطعة', images: [], featured: true,
+      desc: 'توازن مثالي بين الألعاب بدقة 1080p/1440p والمونتاج الخفيف مع منصة AM5 حديثة.',
+      highlights: ['منصة AM5 وذاكرة DDR5', 'إدارة كيابل نظيفة', 'تقرير اختبار أداء وحرارة'],
+      parts: ['cpu-r5-7600', 'mb-b650m', 'ram-d5-16', 'gpu-rtx4060', 'ssd-sn580-1', 'psu-cx650', 'case-h5flow'] },
+    { id: 'build-creator', name: 'Nuvo Creator', cat: 'builds', tier: 'mid', use: ['creator', 'gaming'], brand: 'Nuvostack', discount: 0.03, stock: 3, warranty: 'ضمان المتجر على التجميع + ضمان الوكيل لكل قطعة', images: [], featured: false,
+      desc: 'مصمم للمونتاج والتصميم والبرمجة بـ 32GB رام ومعالج بـ 8 أنوية.',
+      highlights: ['32GB DDR5', 'تخزين 2TB', 'تبريد هوائي مدعّم'],
+      parts: ['cpu-r7-7700', 'mb-b650-atx', 'ram-d5-32', 'gpu-rtx4060ti', 'ssd-p3plus-2', 'psu-cx650', 'case-h5flow', 'cool-ak400'] },
+    { id: 'build-max', name: 'Nuvo Max', cat: 'builds', tier: 'high', use: ['gaming'], brand: 'Nuvostack', discount: 0.03, stock: 2, warranty: 'ضمان المتجر على التجميع + ضمان الوكيل لكل قطعة', images: [], featured: true,
+      desc: 'ألعاب 1440p بإعدادات عالية مع أفضل معالج ألعاب وتبريد مائي.',
+      highlights: ['Ryzen 7 7800X3D', 'تبريد مائي 240 مم', 'اختبار ضغط ممتد'],
+      parts: ['cpu-r7-7800x3d', 'mb-b650-atx', 'ram-d5-32-6000', 'gpu-rtx4070s', 'ssd-p3plus-2', 'psu-rm850e', 'case-lancool216', 'cool-lf2-240'] },
+    { id: 'build-ultra', name: 'Nuvo Ultra', cat: 'builds', tier: 'high', use: ['gaming', 'creator'], brand: 'Nuvostack', discount: 0.03, stock: 1, warranty: 'ضمان المتجر على التجميع + ضمان الوكيل لكل قطعة', images: [], featured: false,
+      desc: 'للأعمال الثقيلة والألعاب بدقة 4K: معالج بـ 20 نواة وكرت RTX 4080 SUPER.',
+      highlights: ['20 نواة', 'RTX 4080 SUPER', 'تبريد مائي 360 مم'],
+      parts: ['cpu-i7-14700k', 'mb-z790', 'ram-d5-32-6000', 'gpu-rtx4080s', 'ssd-p3plus-2', 'psu-rm850e', 'case-lancool216', 'cool-lf3-360'] }
+  ]
+};
+
+</script>
+<script>
+/* Nuvostack – منطق المتجر (بدون واجهة): الأسعار، التوافق، السلة، الطلبات */
+(function (root) {
+  'use strict';
+  var S = root.STORE;
+  var mem = {};
+
+  var LS = {
+    get: function (k, d) {
+      try { var v = root.localStorage.getItem(k); return v ? JSON.parse(v) : d; }
+      catch (e) { return mem[k] !== undefined ? mem[k] : d; }
+    },
+    set: function (k, v) {
+      try { root.localStorage.setItem(k, JSON.stringify(v)); return true; }
+      catch (e) { mem[k] = v; return false; }
+    }
+  };
+
+  /* ---------------------------------- المنتجات ---------------------------------- */
+  var cache = null;
+
+  function rawProducts() {
+    var hidden = LS.get('nv_hidden', []);
+    var custom = LS.get('nv_custom', []);
+    var map = {}, order = [];
+    S.products.forEach(function (p) {
+      if (hidden.indexOf(p.id) < 0) { map[p.id] = p; order.push(p.id); }
+    });
+    custom.forEach(function (p) {
+      if (!map[p.id]) order.push(p.id);
+      map[p.id] = p;
+    });
+    return order.map(function (id) { return map[id]; });
+  }
+
+  function normalize(p) {
+    var q = {};
+    Object.keys(p).forEach(function (k) { q[k] = p[k]; });
+    q.images = p.images || [];
+    if (!q.images.length && S.defaultImages) {
+      var kk = p.cat === 'builds' ? 'build' : (p.sub || 'build');
+      var arr = S.defaultImages[kk];
+      if (arr && arr.length) {
+        var hh = 0;
+        for (var ii = 0; ii < p.id.length; ii++) hh += p.id.charCodeAt(ii);
+        q.images = [arr[hh % arr.length]];
+        q.stockPhoto = true;
+      }
+    }
+    q.specs = p.specs || {};
+    q.use = p.use || [];
+    q.stock = p.stock == null ? 10 : Number(p.stock);
+    q.cond = p.cat === 'refurb' ? 'refurb' : p.cat === 'used' ? 'used' : 'new';
+    return q;
+  }
+
+  var SPEC_LABELS = { cpu: 'المعالج', mb: 'اللوحة الأم', ram: 'الرامات', gpu: 'كرت الشاشة', ssd: 'التخزين', psu: 'مزود الطاقة', case: 'العلبة', cooler: 'التبريد' };
+  var SLOT_ORDER = ['cpu', 'mb', 'ram', 'gpu', 'ssd', 'psu', 'case', 'cooler'];
+
+  function buildCache() {
+    var list = rawProducts().map(normalize);
+    var map = {};
+    list.forEach(function (p) { map[p.id] = p; });
+    list.forEach(function (p) {
+      if (p.cat === 'builds' && p.parts && p.parts.length) {
+        var parts = p.parts.map(function (id) { return map[id]; }).filter(Boolean);
+        p.partsList = parts;
+        var sum = 0, minStock = 9999;
+        parts.forEach(function (x) { sum += x.price; if (x.stock < minStock) minStock = x.stock; });
+        p.partsTotal = sum;
+        if (p.price == null) p.price = Math.round(sum * (1 - (p.discount || 0))) + S.settings.assemblyFee;
+        if (p.oldPrice == null) p.oldPrice = sum + S.settings.assemblyFee;
+        if (p.oldPrice <= p.price) p.oldPrice = null;
+        if (minStock < p.stock) p.stock = minStock;
+        if (!Object.keys(p.specs).length) {
+          var specs = {};
+          SLOT_ORDER.forEach(function (slot) {
+            var x = parts.filter(function (z) { return z.sub === slot; })[0];
+            if (x) specs[SPEC_LABELS[slot]] = x.name;
+            else if (slot === 'gpu') specs[SPEC_LABELS.gpu] = 'مدمج في المعالج';
+          });
+          p.specs = specs;
+        }
+      }
+    });
+    return list;
+  }
+
+  function products() { if (!cache) cache = buildCache(); return cache; }
+  function refresh() { cache = null; }
+  function byId(id) {
+    var l = products();
+    for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i];
+    return null;
+  }
+
+  /* ------------------------------ البحث والفرز والفلترة ------------------------------ */
+  function norm(s) {
+    return String(s || '').toLowerCase()
+      .replace(/[\u064B-\u065F\u0640]/g, '')
+      .replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
+  }
+
+  function searchText(p) {
+    var parts = [p.name, p.brand, p.cat, p.sub, p.tier, p.desc];
+    var cat = S.categories.filter(function (c) { return c.id === p.cat; })[0];
+    if (cat) parts.push(cat.name);
+    var sub = S.subs.filter(function (c) { return c.id === p.sub; })[0];
+    if (sub) parts.push(sub.name);
+    Object.keys(p.specs).forEach(function (k) { parts.push(p.specs[k]); });
+    return norm(parts.join(' '));
+  }
+
+  function filterProducts(f) {
+    f = f || {};
+    var words = norm(f.q).split(/\s+/).filter(Boolean);
+    var brands = f.brand ? String(f.brand).split(',') : null;
+    return products().filter(function (p) {
+      if (f.cat && p.cat !== f.cat) return false;
+      if (f.sub && p.sub !== f.sub) return false;
+      if (f.tier && p.tier !== f.tier) return false;
+      if (f.use && p.use.indexOf(f.use) < 0) return false;
+      if (f.min && p.price < Number(f.min)) return false;
+      if (f.max && p.price > Number(f.max)) return false;
+      if (brands && brands.indexOf(p.brand) < 0) return false;
+      if (f.stock && p.stock <= 0) return false;
+      if (words.length) {
+        var t = searchText(p);
+        for (var i = 0; i < words.length; i++) if (t.indexOf(words[i]) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function sortProducts(list, mode) {
+    var l = list.slice();
+    if (mode === 'price-asc') l.sort(function (a, b) { return a.price - b.price; });
+    else if (mode === 'price-desc') l.sort(function (a, b) { return b.price - a.price; });
+    else if (mode === 'name') l.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    else l.sort(function (a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
+    return l;
+  }
+
+  /* ------------------------------- أداة تصميم التجميعة ------------------------------- */
+  function selParts(sel) {
+    var o = {};
+    SLOT_ORDER.forEach(function (k) { if (sel[k]) { var p = byId(sel[k]); if (p) o[k] = p; } });
+    return o;
+  }
+
+  // سبب عدم توافق قطعة مع الاختيارات الحالية (نص فارغ = متوافقة)
+  function reason(slot, part, P) {
+    var c = part.compat || {};
+    var cpu = P.cpu, mb = P.mb, cs = P.case, gpu = P.gpu, cool = P.cooler;
+    if (slot === 'cpu' && mb && mb.compat.socket !== c.socket) return 'المقبس لا يطابق اللوحة الأم (' + mb.compat.socket + ')';
+    if (slot === 'mb') {
+      if (cpu && cpu.compat.socket !== c.socket) return 'المقبس لا يطابق المعالج (' + cpu.compat.socket + ')';
+      if (cs && cs.compat.formFactors.indexOf(c.formFactor) < 0) return 'حجم اللوحة لا تدعمه العلبة';
+      if (P.ram && P.ram.compat.type !== c.ramType) return 'نوع الرام لا يناسب هذه اللوحة';
+    }
+    if (slot === 'ram' && mb && mb.compat.ramType !== c.type) return 'اللوحة تدعم ' + mb.compat.ramType + ' فقط';
+    if (slot === 'gpu' && cs && c.length > cs.compat.maxGpuLength) return 'أطول من المسموح في العلبة (' + cs.compat.maxGpuLength + ' مم)';
+    if (slot === 'case') {
+      if (mb && c.formFactors.indexOf(mb.compat.formFactor) < 0) return 'لا تدعم حجم اللوحة الأم';
+      if (gpu && gpu.compat.length > c.maxGpuLength) return 'لا تتسع لطول كرت الشاشة';
+      if (cool && cool.compat.type === 'air' && cool.compat.height > c.maxCoolerHeight) return 'لا تتسع لارتفاع المبرد';
+      if (cool && cool.compat.type === 'aio' && c.radiators.indexOf(cool.compat.radiator) < 0) return 'لا تدعم رادياتر ' + cool.compat.radiator + ' مم';
+    }
+    if (slot === 'cooler') {
+      if (cpu && c.sockets.indexOf(cpu.compat.socket) < 0) return 'لا يدعم مقبس المعالج';
+      if (cs && c.type === 'air' && c.height > cs.compat.maxCoolerHeight) return 'أطول من المسموح في العلبة';
+      if (cs && c.type === 'aio' && cs.compat.radiators.indexOf(c.radiator) < 0) return 'العلبة لا تدعم هذا الرادياتر';
+    }
+    return '';
+  }
+
+  function checkBuild(sel, assemble) {
+    var P = selParts(sel);
+    var errors = [], warns = [], oks = [], missing = [];
+    var need = { cpu: 'المعالج', mb: 'اللوحة الأم', ram: 'الرامات', ssd: 'التخزين', psu: 'مزود الطاقة', case: 'العلبة' };
+    Object.keys(need).forEach(function (k) { if (!P[k]) missing.push(need[k]); });
+
+    var total = 0;
+    SLOT_ORDER.forEach(function (k) {
+      if (P[k]) {
+        total += P[k].price;
+        var r = reason(k, P[k], P);
+        if (r) errors.push(P[k].name + ': ' + r);
+      }
+    });
+    if (P.cpu && P.mb && !errors.length) oks.push('المعالج واللوحة الأم متوافقان');
+
+    if (P.cpu && !P.gpu && !P.cpu.compat.igpu) errors.push('المعالج بدون كرت مدمج، أضف كرت شاشة');
+    if (P.cpu && !P.cooler && !P.cpu.compat.stockCooler) errors.push('هذا المعالج بدون مبرد مرفق، أضف مبرداً');
+    if (P.cpu && P.cooler && !P.cpu.compat.stockCooler) oks.push('المبرد مناسب لمعالج بدون مبرد مرفق');
+
+    var watts = 0, status = 'none';
+    if (P.cpu && P.psu) {
+      watts = (P.cpu.compat.tdp || 65) + (P.gpu ? P.gpu.compat.tdp : 0) + 120;
+      var w = P.psu.compat.watts;
+      if (w < watts) { errors.push('مزود الطاقة ' + w + 'W أقل من الاستهلاك المقدّر ' + watts + 'W'); status = 'bad'; }
+      else if (w < watts * 1.25) { warns.push('مزود الطاقة يكفي لكن بهامش ضيق (المقدّر ' + watts + 'W)'); status = 'tight'; }
+      else { oks.push('مزود الطاقة كافٍ (المقدّر ' + watts + 'W من ' + w + 'W)'); status = 'ok'; }
+    }
+    var fee = assemble ? S.settings.assemblyFee : 0;
+    return {
+      parts: P, errors: errors, warns: warns, oks: oks, missing: missing,
+      watts: watts, powerStatus: status, partsTotal: total, fee: fee, total: total + fee,
+      valid: !errors.length && !missing.length
+    };
+  }
+
+  /* ------------------------------------ السلة ------------------------------------ */
+  function cartGet() { return LS.get('nv_cart', []); }
+  function cartSave(c) { LS.set('nv_cart', c); }
+  function cartAdd(id, qty) {
+    var c = cartGet(), l = null;
+    c.forEach(function (x) { if (x.type === 'p' && x.id === id) l = x; });
+    if (l) l.qty += qty || 1; else c.push({ key: 'p:' + id, type: 'p', id: id, qty: qty || 1 });
+    cartSave(c); return c;
+  }
+  function cartAddCustom(sel, assemble) {
+    var c = cartGet();
+    c.push({ key: 'c:' + Date.now(), type: 'c', sel: sel, assemble: !!assemble, qty: 1 });
+    cartSave(c); return c;
+  }
+  function cartSetQty(key, qty) {
+    var c = cartGet().map(function (x) { if (x.key === key) x.qty = Math.max(1, Math.min(20, qty)); return x; });
+    cartSave(c); return c;
+  }
+  function cartRemove(key) { var c = cartGet().filter(function (x) { return x.key !== key; }); cartSave(c); return c; }
+  function cartClear() { cartSave([]); }
+  function cartCount() { return cartGet().reduce(function (n, x) { return n + x.qty; }, 0); }
+
+  function cartLines() {
+    var out = [];
+    cartGet().forEach(function (x) {
+      if (x.type === 'p') {
+        var p = byId(x.id);
+        if (!p) return;
+        out.push({ key: x.key, type: 'p', id: p.id, name: p.name, product: p, unit: p.price, qty: x.qty, total: p.price * x.qty, stock: p.stock });
+      } else {
+        var chk = checkBuild(x.sel || {}, x.assemble);
+        var names = [];
+        SLOT_ORDER.forEach(function (k) { if (chk.parts[k]) names.push(chk.parts[k].name); });
+        out.push({ key: x.key, type: 'c', name: 'تجميعة مخصصة' + (x.assemble ? ' (مع التجميع والاختبار)' : ' (قطع للتركيب الذاتي)'), parts: names, unit: chk.total, qty: x.qty, total: chk.total * x.qty, stock: 99 });
+      }
+    });
+    return out;
+  }
+
+  function cartTotals(code) {
+    var lines = cartLines();
+    var sub = lines.reduce(function (n, l) { return n + l.total; }, 0);
+    var coupon = code ? S.settings.coupons[String(code).trim().toUpperCase()] : null;
+    var discount = 0;
+    if (coupon) discount = coupon.type === 'percent' ? Math.round(sub * coupon.value / 100) : Math.min(sub, coupon.value);
+    var after = sub - discount;
+    var ship = !lines.length ? 0 : (after >= S.settings.shipping.freeOver ? 0 : S.settings.shipping.flat);
+    var total = after + ship;
+    var vat = Math.round(total * S.settings.vat / (1 + S.settings.vat));
+    return { lines: lines, subtotal: sub, discount: discount, coupon: coupon ? String(code).trim().toUpperCase() : '', shipping: ship, total: total, vat: vat };
+  }
+
+  /* ------------------------------------ الطلبات ------------------------------------ */
+  function orders() { return LS.get('nv_orders', []); }
+  function orderSave(o) { var l = orders(); l.unshift(o); LS.set('nv_orders', l); }
+  function orderGet(no) { var l = orders(); for (var i = 0; i < l.length; i++) if (l[i].no === no) return l[i]; return null; }
+  function newOrderNo() { return 'NV-' + String(Date.now()).slice(-6) + Math.floor(Math.random() * 90 + 10); }
+
+  function money(n) { return Number(n).toLocaleString('en-US') + ' ' + S.settings.currency; }
+  function validPhone(s) { return /^(05\d{8}|\+?9665\d{8}|009665\d{8})$/.test(String(s).replace(/[\s-]/g, '')); }
+
+  root.NV = {
+    LS: LS, products: products, refresh: refresh, byId: byId, filterProducts: filterProducts, sortProducts: sortProducts,
+    checkBuild: checkBuild, reason: reason, selParts: selParts, SLOT_ORDER: SLOT_ORDER, SPEC_LABELS: SPEC_LABELS,
+    cartGet: cartGet, cartAdd: cartAdd, cartAddCustom: cartAddCustom, cartSetQty: cartSetQty, cartRemove: cartRemove, cartClear: cartClear,
+    cartCount: cartCount, cartLines: cartLines, cartTotals: cartTotals,
+    orders: orders, orderSave: orderSave, orderGet: orderGet, newOrderNo: newOrderNo, money: money, validPhone: validPhone, norm: norm
+  };
+})(typeof window !== 'undefined' ? window : global);
+
+</script>
+<script>
+/* Nuvostack – رسومات واقعية للقطع بالـ SVG (مولَّدة بالكود، بدون صور من الإنترنت) */
+(function (root) {
+  'use strict';
+  var ACC = { MSI: '#ff3b30', ASUS: '#19b5ff', Gigabyte: '#ff8a00', Sapphire: '#2f6bff', Palit: '#ffb100', Corsair: '#ffd400', Kingston: '#e11d2e', 'G.SKILL': '#ff2e63',
+    'Western Digital': '#1f6fe5', Samsung: '#2a46d6', Crucial: '#e0242b', Seagate: '#16a34a', 'Cooler Master': '#a855f7', NZXT: '#9aa4b8', 'Lian Li': '#22d3ee', DeepCool: '#2dd4bf',
+    Thermalright: '#ef4444', Arctic: '#38bdf8', AOC: '#ef4444', LG: '#b4b9c6', Logitech: '#22d3ee', HyperX: '#ef4444', Intel: '#0071c5', AMD: '#ed1c24', Dell: '#0e7ac4', NVIDIA: '#76b900', Nuvostack: '#7C4DFF' };
+  function acc(p) { return ACC[p.brand] || '#7C4DFF'; }
+  function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function stops(a) { return a.map(function (s) { return '<stop offset="' + s[0] + '" stop-color="' + s[1] + '"' + (s[2] != null ? ' stop-opacity="' + s[2] + '"' : '') + '/>'; }).join(''); }
+  function lg(id, x1, y1, x2, y2, a) { return '<linearGradient id="' + id + '" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '">' + stops(a) + '</linearGradient>'; }
+  function rg(id, a) { return '<radialGradient id="' + id + '" cx="50%" cy="50%" r="50%">' + stops(a) + '</radialGradient>'; }
+  function R(x, y, w, h, r, fill, ex) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + (r || 0) + '" fill="' + fill + '"' + (ex || '') + '/>'; }
+  function C(cx, cy, r, fill, ex) { return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + fill + '"' + (ex || '') + '/>'; }
+  function T(x, y, t, size, fill, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + size + '" fill="' + fill + '" font-family="Cairo,Arial,sans-serif" font-weight="' + (o.w || 700) + '" text-anchor="' + (o.a || 'middle') + '"' + (o.ls ? ' letter-spacing="' + o.ls + '"' : '') + '>' + esc(t) + '</text>'; }
+  function P(d, fill, ex) { return '<path d="' + d + '" fill="' + fill + '"' + (ex || '') + '/>'; }
+  var GLOW = function (id) { return ' filter="url(#' + id + 'gl)"'; };
+
+  function baseDefs(id) {
+    return rg(id + 'bg', [[0, '#ffffff', 0.9], [1, '#ffffff', 0]]) +
+      '<filter id="' + id + 'sh" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>' +
+      '<filter id="' + id + 'gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>' +
+      rg(id + 'fg', [[0, '#222838'], [1, '#0b0e15']]) + rg(id + 'hub', [[0, '#5a6480'], [1, '#161a26']]) +
+      '<path id="' + id + 'bl" d="M0,-9 C18,-12 36,-32 30,-43 C14,-39 3,-27 0,-9Z" fill="#2b3347" stroke="#566083" stroke-width=".7"/>' +
+      lg(id + 'dk', 0, 0, 0, 1, [[0, '#3b4358'], [0.1, '#252b3b'], [1, '#0d1018']]) +
+      lg(id + 'mt', 0, 0, 1, 1, [[0, '#f4f6fb'], [0.45, '#b9c0cf'], [0.55, '#dfe3ec'], [1, '#8b94a8']]) +
+      lg(id + 'mt2', 0, 0, 0, 1, [[0, '#e8ebf2'], [0.5, '#a6aebf'], [1, '#6f788c']]) +
+      lg(id + 'pcb', 0, 0, 1, 1, [[0, '#1d2336'], [1, '#0e121d']]) +
+      lg(id + 'au', 0, 0, 0, 1, [[0, '#f3d27a'], [1, '#b58a2b']]) +
+      lg(id + 'cu', 0, 0, 0, 1, [[0, '#f6b183'], [1, '#b4602f']]);
+  }
+  function floor(id, cx, cy, rx) { return '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + rx + '" ry="11" fill="#0b1020" opacity=".3" filter="url(#' + id + 'sh)"/>'; }
+  function fan(id, cx, cy, r, a, n) {
+    n = n || 9; var s = C(cx, cy, r + 3, '#07090e') + C(cx, cy, r, 'url(#' + id + 'fg)');
+    for (var k = 0; k < n; k++) s += '<use xlink:href="#' + id + 'bl" transform="translate(' + cx + ',' + cy + ') rotate(' + (k * 360 / n) + ') scale(' + (r / 44) + ')"/>';
+    return s + C(cx, cy, r * 0.25, 'url(#' + id + 'hub)') + '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.25) + '" fill="none" stroke="' + a + '" stroke-width="' + Math.max(1, r * 0.06) + '"/>';
+  }
+  function ring(cx, cy, r, a, w) { return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="' + a + '" stroke-width="' + (w || 2) + '"/>'; }
+  function lines(x, y, w, n, gap, col, sw) { var s = ''; for (var i = 0; i < n; i++) s += '<line x1="' + x + '" y1="' + (y + i * gap) + '" x2="' + (x + w) + '" y2="' + (y + i * gap) + '" stroke="' + col + '" stroke-width="' + (sw || 1) + '"/>'; return s; }
+  function vlines(x, y, h, n, gap, col, sw) { var s = ''; for (var i = 0; i < n; i++) s += '<line x1="' + (x + i * gap) + '" y1="' + y + '" x2="' + (x + i * gap) + '" y2="' + (y + h) + '" stroke="' + col + '" stroke-width="' + (sw || 1) + '"/>'; return s; }
+  function cap(p) { var t = ''; var m = (p.name || '').match(/(\d+)\s?(TB|GB)/i); return m ? m[1] + m[2].toUpperCase() : ''; }
+
+  var DRAW = {};
+
+  /* --------------------------------- كرت الشاشة --------------------------------- */
+  DRAW.gpu = function (p, id) {
+    var c = p.compat || {}, a = acc(p), fans = (c.length && c.length >= 270) || /3X/i.test(p.name) ? 3 : 2;
+    var W = fans === 3 ? 336 : 292, H = 126, x = (400 - W) / 2 + 8, y = 138, r = fans === 3 ? 38 : 42, s = floor(id, 200, 300, W / 2);
+    s += R(x - 22, y + 6, 18, H - 8, 2, 'url(#' + id + 'mt2)') + R(x - 17, y + 16, 8, 10, 1, '#2b3140') + R(x - 17, y + 34, 8, 10, 1, '#2b3140') + R(x - 17, y + 52, 8, 10, 1, '#2b3140');
+    s += R(x, y, W, H, 12, 'url(#' + id + 'dk)') + '<rect x="' + (x + 1) + '" y="' + (y + 1) + '" width="' + (W - 2) + '" height="' + (H - 2) + '" rx="11" fill="none" stroke="#505a74" stroke-opacity=".55"/>';
+    s += R(x + 6, y + H - 6, W - 12, 3, 1.5, a, ' opacity=".9"') + R(x + 6, y + H - 6, W - 12, 3, 1.5, a, GLOW(id) + ' opacity=".7"');
+    for (var i = 0; i < fans; i++) s += fan(id, x + W * (i + 0.5) / fans, y + H / 2 - 4, r, a);
+    s += R(x + 34, y + H + 4, W - 76, 13, 1, 'url(#' + id + 'au)');
+    s += vlines(x + 36, y + H + 4, 13, Math.floor((W - 76) / 5), 5, '#7d5d1b', 1.6);
+    s += T(x + W - 14, y + 16, (p.brand || '').toUpperCase(), 8.5, '#aeb7cc', { a: 'end', ls: 1.5 });
+    return s;
+  };
+
+  /* ---------------------------------- المعالج ---------------------------------- */
+  DRAW.cpu = function (p, id) {
+    var amd = /AMD|Ryzen/i.test(p.name + p.brand), s = floor(id, 200, 322, 130), m;
+    if (amd) {
+      m = (p.name.match(/Ryzen\s+(\d)\s+(\w+)/i) || []);
+      s += R(84, 84, 232, 232, 16, 'url(#' + id + 'pcb)', ' stroke="#3b4358"') + P('M84,300 L84,316 L100,316 Z', '#e1b447');
+      s += R(104, 104, 192, 192, 10, 'url(#' + id + 'mt)', ' stroke="#8b94a8"');
+      var n = [[118, 98], [160, 98], [226, 98], [268, 98], [118, 292], [160, 292], [226, 292], [268, 292], [98, 118], [98, 160], [98, 226], [98, 268], [292, 118], [292, 160], [292, 226], [292, 268]];
+      for (var i = 0; i < n.length; i++) { var h = i < 8; s += R(n[i][0] - (h ? 11 : 4), n[i][1] - (h ? 4 : 11), h ? 22 : 8, h ? 8 : 22, 3, '#10131c'); }
+      s += T(200, 168, 'AMD', 18, '#4b5469', { ls: 4 }) + T(200, 206, 'RYZEN', 28, '#4b5469', { ls: 3 }) + T(200, 244, (m[1] || '5') + ' ' + (m[2] || ''), 22, '#4b5469', { ls: 1 });
+    } else {
+      m = (p.name.match(/i(\d)-?(\w+)/i) || []);
+      s += R(70, 98, 260, 214, 14, 'url(#' + id + 'pcb)', ' stroke="#3b4358"') + P('M70,296 L70,312 L86,312 Z', '#e1b447');
+      s += R(92, 118, 216, 172, 10, 'url(#' + id + 'mt)', ' stroke="#8b94a8"');
+      s += T(200, 170, 'intel', 26, '#0071c5', { w: 800 }) + T(200, 212, 'CORE', 20, '#4b5469', { ls: 4 }) + T(200, 248, 'i' + (m[1] || '5') + ' ' + (m[2] || '').toUpperCase(), 22, '#4b5469', { ls: 1 });
+    }
+    return s;
+  };
+
+  /* ----------------------------------- الرام ----------------------------------- */
+  DRAW.ram = function (p, id) {
+    var a = acc(p), rgb = /RGB/i.test(p.name), d5 = ((p.compat && p.compat.type) || p.name) && /DDR5/.test((p.compat && p.compat.type) || p.name), s = '';
+    s += '<defs><pattern id="' + id + 'fp" width="6" height="14" patternUnits="userSpaceOnUse"><rect width="4" height="14" fill="#d9ad45"/></pattern>' +
+      lg(id + 'rgb', 0, 0, 1, 0, [[0, '#ff2e63'], [0.25, '#ffd400'], [0.5, '#22c55e'], [0.75, '#22d3ee'], [1, '#7c4dff']]) + '</defs>';
+    s += floor(id, 200, 336, 150);
+    [118, 214].forEach(function (y, k) {
+      var x = 44, w = 312;
+      s += R(x, y + 52, w, 14, 1, 'url(#' + id + 'pcb)') + R(x + 4, y + 54, w - 8, 12, 0, 'url(#' + id + 'fp)');
+      s += R(d5 ? x + w * 0.4 : x + w * 0.52, y + 52, 5, 14, 0, '#c7ccd8');
+      s += R(x, y, w, 56, 7, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".5"');
+      s += lines(x + 10, y + 14, w - 20, 3, 9, '#0d1018', 2);
+      if (rgb) { s += R(x + 6, y + 3, w - 12, 8, 4, 'url(#' + id + 'rgb)', GLOW(id) + ' opacity=".8"') + R(x + 6, y + 3, w - 12, 8, 4, 'url(#' + id + 'rgb)'); }
+      else s += R(x + 6, y + 4, w - 12, 3, 1.5, a);
+      s += R(x + 62, y + 18, 190, 28, 4, '#e9edf5', ' opacity=".96"') + T(x + 157, y + 37, (cap(p) || '16GB') + ' ' + (d5 ? 'DDR5' : 'DDR4'), 15, '#1b2030', { ls: 1 });
+      s += T(x + 36, y + 38, (p.brand || '').slice(0, 8).toUpperCase(), 8, '#c3cadb', { ls: 0.5 });
+    });
+    return s;
+  };
+
+  /* ----------------------------------- التخزين ----------------------------------- */
+  DRAW.ssd = function (p, id) {
+    var a = acc(p), s = '';
+    if (/HDD|BarraCuda/i.test(p.name + p.id)) {
+      s += floor(id, 200, 346, 120) + R(100, 40, 200, 306, 12, 'url(#' + id + 'mt2)', ' stroke="#6f788c"');
+      [[116, 56], [284, 56], [116, 330], [284, 330]].forEach(function (q) { s += C(q[0], q[1], 6, '#59627a') + C(q[0], q[1], 2.4, '#1a1e2b'); });
+      s += R(118, 96, 164, 196, 6, '#f1f4fa', ' stroke="#b5bccb"') + R(118, 96, 164, 34, 6, acc(p) === '#16a34a' ? '#16a34a' : a) + T(200, 120, (p.brand || '').toUpperCase(), 15, '#fff', { ls: 2 });
+      s += T(200, 178, cap(p) || '2TB', 38, '#1b2030') + T(200, 208, 'HDD 7200 RPM', 14, '#5d6785', { w: 600 }) + T(200, 236, 'SATA III', 13, '#5d6785', { w: 600 });
+      s += lines(138, 258, 124, 3, 8, '#cdd3e0', 1.4);
+      return s;
+    }
+    s += floor(id, 200, 270, 160);
+    s += R(34, 150, 332, 92, 5, 'url(#' + id + 'pcb)', ' stroke="#3b4358"');
+    s += P('M34,196 A9,9 0 0 1 34,196 M34,178 A14,14 0 0 0 34,214 Z', '#cfd4e0') + C(46, 196, 5, '#d4d9e4');
+    s += '<defs><pattern id="' + id + 'fp" width="6" height="22" patternUnits="userSpaceOnUse"><rect width="4" height="22" fill="#d9ad45"/></pattern></defs>' + R(300, 220, 62, 22, 1, 'url(#' + id + 'fp)') + R(322, 220, 6, 22, 0, '#1a1e2b');
+    s += R(70, 158, 64, 76, 5, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"') + R(142, 166, 74, 60, 4, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"') + R(224, 166, 66, 60, 4, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"');
+    s += R(60, 156, 232, 80, 5, a, ' opacity=".94"') + R(60, 156, 232, 80, 5, 'url(#' + id + 'dk)', ' opacity=".28"');
+    s += T(176, 190, (p.brand === 'Western Digital' ? 'WD BLUE' : (p.brand || '').toUpperCase()), 17, '#ffffff', { ls: 2 }) + T(176, 218, (cap(p) || '1TB') + '  NVMe  SSD', 14, '#eef1f8', { w: 600, ls: 1 });
+    return s;
+  };
+
+  /* ------------------------------- مزود الطاقة ------------------------------- */
+  DRAW.psu = function (p, id) {
+    var a = acc(p), w = ((p.compat && p.compat.watts) || (p.name.match(/(\d{3})/) || [])[1] || '650'), gold = /Gold/i.test(p.name + JSON.stringify(p.specs)), s = floor(id, 200, 322, 140);
+    s += R(48, 100, 304, 214, 12, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"');
+    s += R(56, 108, 288, 4, 2, a, ' opacity=".9"');
+    s += C(148, 206, 76, '#0b0e15') + C(148, 206, 70, 'url(#' + id + 'fg)');
+    for (var k = 1; k <= 5; k++) s += ring(148, 206, k * 13, '#3b4358', 1.6);
+    for (var j = 0; j < 12; j++) s += '<line x1="148" y1="206" x2="' + (148 + 68 * Math.cos(j * Math.PI / 6)) + '" y2="' + (206 + 68 * Math.sin(j * Math.PI / 6)) + '" stroke="#3b4358" stroke-width="1.4"/>';
+    s += C(148, 206, 12, 'url(#' + id + 'hub)') + ring(148, 206, 12, a, 2);
+    s += R(236, 128, 100, 92, 6, '#0f131c', ' stroke="#2b3347"') + T(286, 176, w + 'W', 34, '#f4f6fb') + T(286, 198, (p.brand || '').toUpperCase(), 11, '#aeb7cc', { ls: 2 });
+    s += R(246, 204, 80, 12, 3, gold ? '#d9ad45' : '#b4602f') + T(286, 214, gold ? '80+ GOLD' : '80+ BRONZE', 9, '#1a1e2b', { ls: 1 });
+    for (var q = 0; q < 6; q++) s += R(240 + q * 17, 262, 13, 30, 3, '#0a0d14', ' stroke="#2b3347"');
+    return s;
+  };
+
+  /* -------------------------------- العلبة والتجميعات -------------------------------- */
+  DRAW.tower = function (p, id, o) {
+    o = o || {};
+    var parts = {}; (p.partsList || []).forEach(function (x) { parts[x.sub] = x; });
+    var isCase = p.sub === 'case' && p.cat !== 'builds', cc = isCase ? (p.compat || {}) : ((parts.case && parts.case.compat) || {});
+    var small = cc.formFactors ? cc.formFactors.indexOf('ATX') < 0 : (!isCase && p.cat !== 'builds' ? false : false);
+    var a = isCase ? acc(p) : ({ eco: '#2F6BFF', mid: '#8b5cf6', high: '#22D3EE' }[p.tier] || '#7C4DFF'); if (!isCase && p.cat === 'refurb') a = '#22C55E';
+    var gpu = isCase ? null : parts.gpu, gf = gpu ? ((gpu.compat && gpu.compat.length >= 270) ? 3 : 2) : 0;
+    var cool = isCase ? null : parts.cooler, aio = cool && cool.compat && cool.compat.type === 'aio' ? cool.compat.radiator : 0, air = cool && cool.compat && cool.compat.type === 'air';
+    var rgbRam = parts.ram && /RGB/i.test(parts.ram.name);
+    var W = small ? 178 : 204, H = small ? 304 : 340, X = (400 - W) / 2, Y = small ? 42 : 26, s = '';
+    s += '<defs>' + lg(id + 'gl2', 0, 0, 1, 1, [[0, '#1a2133'], [1, '#05070c']]) + lg(id + 'rgb', 0, 0, 1, 0, [[0, '#ff2e63'], [0.3, '#ffd400'], [0.6, '#22d3ee'], [1, '#7c4dfF']]) + '</defs>';
+    if (o.studio !== false) s += floor(id, 200, Y + H + 14, W / 2 + 20);
+    s += R(X + 14, Y + H, 22, 10, 3, '#161a26') + R(X + W - 36, Y + H, 22, 10, 3, '#161a26');
+    s += R(X, Y, W, H, 16, 'url(#' + id + 'dk)', ' stroke="#4a5470" stroke-opacity=".7"') + R(X + 40, Y - 5, W - 80, 6, 3, '#161a26');
+    var gx = X + 10, gy = Y + 12, gw = W - 20, gh = H - 24;
+    s += R(gx, gy, gw, gh, 9, 'url(#' + id + 'gl2)', ' stroke="#2b3347"');
+    // front fans (left)
+    var nf = small ? 2 : 3, fr = small ? 15 : 16;
+    for (var i = 0; i < nf; i++) { var fy = gy + 34 + i * (small ? 56 : 58); s += ring(gx + 20, fy, fr + 4, a, 2.4).replace('/>', ' opacity=".85"' + GLOW(id) + '/>') + fan(id, gx + 20, fy, fr, a); }
+    // motherboard
+    var mx = gx + 44, my = gy + 8, mw = gw - 52, mh = gh - 64;
+    s += R(mx, my, mw, mh, 4, 'url(#' + id + 'pcb)', ' stroke="#2f374c"');
+    var cx = mx + mw * 0.36, cy = my + mh * 0.3;
+    s += R(mx + 4, my + 4, 10, mh * 0.5, 2, '#222a3b') + R(cx - 3, my + 4, mw * 0.5, 8, 2, '#222a3b');
+    if (aio) {
+      var rn = aio === 360 ? 3 : 2, rw = mw + 8, rx0 = mx - 2;
+      s += R(rx0 - 2, gy + 4, rw + 4, 24, 4, '#0b0e15', ' stroke="#3b4358"');
+      for (var q = 0; q < rn; q++) s += fan(id, rx0 + rw * (q + 0.5) / rn, gy + 16, 10, a, 7);
+      s += '<path d="M' + (rx0 + 8) + ',' + (gy + 28) + ' C' + (rx0 + 4) + ',' + (cy - 20) + ' ' + (cx - 30) + ',' + (cy - 10) + ' ' + (cx - 10) + ',' + (cy - 4) + '" stroke="#0a0c12" stroke-width="5" fill="none"/>';
+      s += '<path d="M' + (rx0 + 20) + ',' + (gy + 28) + ' C' + (rx0 + 16) + ',' + (cy - 14) + ' ' + (cx - 22) + ',' + (cy - 2) + ' ' + (cx - 6) + ',' + (cy + 6) + '" stroke="#0a0c12" stroke-width="5" fill="none"/>';
+      s += C(cx, cy, 16, 'url(#' + id + 'dk)', ' stroke="#566083"') + C(cx, cy, 9, a, ' opacity=".9"') + C(cx, cy, 9, a, GLOW(id) + ' opacity=".6"');
+    } else if (air) {
+      s += R(cx - 24, cy - 28, 48, 56, 3, 'url(#' + id + 'mt2)', ' stroke="#6f788c"') + vlines(cx - 20, cy - 26, 52, 9, 5, '#8d96aa', 1) + fan(id, cx, cy, 18, a, 7);
+    } else {
+      s += C(cx, cy, 20, '#0b0e15', ' stroke="#2b3347"') + fan(id, cx, cy, 14, '#566083', 7);
+    }
+    // RAM
+    for (var r2 = 0; r2 < 2; r2++) s += R(cx + 36 + r2 * 9, cy - 28, 5, 56, 1.5, rgbRam ? 'url(#' + id + 'rgb)' : 'url(#' + id + 'dk)', rgbRam ? '' : ' stroke="#566083" stroke-opacity=".6"');
+    if (rgbRam) s += R(cx + 36, cy - 28, 14, 56, 2, 'url(#' + id + 'rgb)', GLOW(id) + ' opacity=".55"');
+    // chipset + slots
+    s += R(mx + mw * 0.55, my + mh * 0.66, 26, 26, 3, '#222a3b', ' stroke="#3b4358"');
+    for (var sl = 0; sl < 3; sl++) s += R(mx + 6, my + mh * 0.62 + sl * 12 + (sl ? 12 : 0), mw * 0.5, 4, 1, '#0b0e15');
+    // GPU
+    if (gpu) {
+      var gy2 = my + mh * 0.6, gw2 = gw - 40;
+      s += R(gx + 34, gy2, gw2, 34, 5, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".7"') + R(gx + 36, gy2 + 30, gw2 - 4, 2, 1, a);
+      for (var g = 0; g < gf; g++) s += fan(id, gx + 34 + gw2 * (g + 0.5) / gf, gy2 + 16, gf === 3 ? 11 : 13, a, 7);
+    }
+    // PSU shroud
+    var py = gy + gh - 50;
+    s += R(gx + 3, py, gw - 6, 47, 5, 'url(#' + id + 'dk)', ' stroke="#2b3347"') + lines(gx + 14, py + 12, gw - 28, 3, 9, '#0b0e15', 2) + R(gx + 3, py, gw - 6, 2, 1, a, ' opacity=".8"');
+    // glass reflection
+    s += '<polygon points="' + (gx + gw * 0.5) + ',' + gy + ' ' + (gx + gw * 0.82) + ',' + gy + ' ' + (gx + gw * 0.2) + ',' + (gy + gh) + ' ' + gx + ',' + (gy + gh) + '" fill="#ffffff" opacity=".055"/>';
+    return s;
+  };
+  DRAW.case = DRAW.tower; DRAW.build = DRAW.tower;
+
+  /* --------------------------------- التبريد --------------------------------- */
+  DRAW.cooler = function (p, id) {
+    var c = p.compat || {}, a = acc(p), s = '';
+    if (c.type === 'aio') {
+      var n = c.radiator === 360 ? 3 : 2, rw = n === 3 ? 340 : 270, x = (400 - rw) / 2, r = n === 3 ? 37 : 44;
+      s += floor(id, 200, 340, rw / 2) + R(x, 70, rw, 100, 10, '#0b0e15', ' stroke="#3b4358"') + vlines(x + 4, 74, 92, Math.floor(rw / 6), 6, '#1b2030', 1);
+      for (var i = 0; i < n; i++) s += fan(id, x + rw * (i + 0.5) / n, 120, r, a, 9);
+      s += '<path d="M' + (x + 20) + ',170 C' + (x + 20) + ',250 150,250 150,276" stroke="#0a0c12" stroke-width="9" fill="none"/><path d="M' + (x + 48) + ',170 C' + (x + 48) + ',230 176,236 176,282" stroke="#0a0c12" stroke-width="9" fill="none"/>';
+      s += C(170, 300, 46, 'url(#' + id + 'dk)', ' stroke="#566083"') + C(170, 300, 30, '#0b0e15') + C(170, 300, 30, a, ' opacity=".18"') + ring(170, 300, 30, a, 2.5) + T(170, 306, (p.brand || '').slice(0, 6).toUpperCase(), 10, '#e8ecf5', { ls: 1.5 });
+      return s;
+    }
+    s += floor(id, 200, 344, 120) + R(90, 62, 190, 244, 6, 'url(#' + id + 'mt2)', ' stroke="#6f788c"') + vlines(96, 68, 232, 31, 6, '#8e97ac', 1);
+    s += R(92, 306, 186, 14, 2, 'url(#' + id + 'cu)') + R(100, 322, 172, 10, 2, 'url(#' + id + 'mt)');
+    for (var h = 0; h < 5; h++) s += R(104 + h * 34, 316, 20, 16, 8, 'url(#' + id + 'cu)');
+    s += R(70, 86, 224, 224, 18, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".7"') + fan(id, 182, 198, 86, a, 9) + ring(182, 198, 92, a, 2).replace('/>', ' opacity=".6"/>');
+    return s;
+  };
+
+  /* ---------------------------------- الشاشة ---------------------------------- */
+  DRAW.monitor = function (p, id) {
+    var a = acc(p), hz = (p.specs && p.specs['معدل التحديث']) || '', s = '<defs>' + lg(id + 'scr', 0, 0, 1, 1, [[0, '#2F6BFF'], [0.55, '#7C4DFF'], [1, '#0b1020']]) + '</defs>';
+    s += floor(id, 200, 338, 130) + R(184, 262, 32, 62, 4, 'url(#' + id + 'mt2)') + P('M110,336 L290,336 L272,320 L128,320 Z', 'url(#' + id + 'dk)', ' stroke="#566083"');
+    s += R(28, 62, 344, 214, 11, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".7"') + R(38, 72, 324, 190, 4, 'url(#' + id + 'scr)');
+    s += '<path d="M38,200 C110,150 170,260 250,200 C300,165 330,190 362,170 L362,262 L38,262 Z" fill="#ffffff" opacity=".12"/><path d="M38,230 C120,190 190,270 262,226 C310,200 340,224 362,208 L362,262 L38,262 Z" fill="#22d3ee" opacity=".18"/>';
+    s += C(300, 120, 26, '#ffffff', ' opacity=".14"') + R(54, 86, 60, 8, 4, '#ffffff', ' opacity=".5"') + R(54, 100, 36, 6, 3, '#ffffff', ' opacity=".3"');
+    s += '<polygon points="38,72 200,72 120,262 38,262" fill="#fff" opacity=".07"/>';
+    if (hz) s += R(54, 232, 58, 20, 10, '#0b1020', ' opacity=".6"') + T(83, 247, hz, 12, '#ffffff');
+    s += T(200, 272, (p.brand || '').toUpperCase(), 8, '#8a93a8', { ls: 3 });
+    return s;
+  };
+
+  /* ---------------------------------- الملحقات ---------------------------------- */
+  DRAW.acc = function (p, id) {
+    var a = acc(p), s = '';
+    if (/سماعة|Cloud|Headset/i.test(p.name)) {
+      s += floor(id, 200, 346, 120) + '<path d="M96,196 C96,70 304,70 304,196" fill="none" stroke="#0b0e15" stroke-width="22" stroke-linecap="round"/><path d="M96,196 C96,74 304,74 304,196" fill="none" stroke="url(#' + id + 'dk)" stroke-width="14" stroke-linecap="round"/><path d="M120,150 C140,98 260,98 280,150" fill="none" stroke="' + a + '" stroke-width="5" stroke-linecap="round" opacity=".9"/>';
+      [96, 304].forEach(function (cx) { s += '<ellipse cx="' + cx + '" cy="236" rx="50" ry="68" fill="url(#' + id + 'dk)" stroke="#566083" stroke-opacity=".7"/><ellipse cx="' + (cx > 200 ? cx - 8 : cx + 8) + '" cy="236" rx="36" ry="52" fill="#0b0e15"/>' + ring(cx, 236, 26, a, 3).replace('/>', ' opacity=".9"/>') + C(cx, 236, 10, a, ' opacity=".5"'); });
+      s += '<path d="M62,276 C52,318 80,336 118,330" fill="none" stroke="#0b0e15" stroke-width="7" stroke-linecap="round"/>' + R(110, 322, 30, 16, 8, '#161a26', ' stroke="' + a + '"');
+      return s;
+    }
+    s += floor(id, 200, 352, 90) + '<path d="M200,40 C282,40 308,104 304,196 C300,290 268,352 200,352 C132,352 100,290 96,196 C92,104 118,40 200,40 Z" fill="url(#' + id + 'dk)" stroke="#566083" stroke-opacity=".8"/>';
+    s += '<path d="M200,40 C150,40 124,84 118,150 L196,150 L196,40 Z" fill="#ffffff" opacity=".06"/><line x1="200" y1="44" x2="200" y2="156" stroke="#0b0e15" stroke-width="3"/><path d="M118,150 C140,160 260,160 282,150" stroke="#0b0e15" stroke-width="3" fill="none"/>';
+    s += R(191, 70, 18, 40, 9, '#0b0e15') + R(194, 76, 12, 14, 6, a) + R(96, 168, 14, 26, 6, '#0b0e15') + R(96, 202, 14, 26, 6, '#0b0e15');
+    s += C(200, 262, 28, a, GLOW(id) + ' opacity=".6"') + C(200, 262, 20, '#0b0e15') + ring(200, 262, 20, a, 3) + T(200, 269, 'G', 20, a);
+    return s;
+  };
+
+  /* ---------------------------------- اللوحة الأم ---------------------------------- */
+  DRAW.mb = function (p, id) {
+    var c = p.compat || {}, a = acc(p), atx = c.formFactor === 'ATX', W = atx ? 308 : 252, H = 252, X = (400 - W) / 2, Y = 74, s = floor(id, 200, Y + H + 14, W / 2);
+    s += R(X, Y, W, H, 6, 'url(#' + id + 'pcb)', ' stroke="#3b4358"');
+    [[X + 8, Y + 8], [X + W - 8, Y + 8], [X + 8, Y + H - 8], [X + W - 8, Y + H - 8], [X + W / 2, Y + H - 8]].forEach(function (q) { s += C(q[0], q[1], 3.2, '#c7ccd8'); });
+    s += R(X + 4, Y + 26, 34, 100, 3, 'url(#' + id + 'mt2)') + lines(X + 8, Y + 34, 26, 5, 18, '#6f788c', 1.4);
+    var sx = X + 96, sy = Y + 64, sock = /AM/.test(c.socket || '') ? [58, 58] : [50, 62];
+    s += R(sx - 40, sy - 28, 18, 86, 2, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"') + R(sx - 22, sy - 38, 90, 10, 2, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"');
+    s += R(sx - 4, sy - 4, sock[0] + 8, sock[1] + 8, 3, 'url(#' + id + 'mt2)', ' stroke="#6f788c"') + R(sx + 4, sy + 4, sock[0] - 8, sock[1] - 8, 2, '#10131c') + R(sx + 8, sy + 8, sock[0] - 16, sock[1] - 16, 1, '#1d2336');
+    for (var i = 0; i < 4; i++) s += R(X + W * 0.56 + i * 14, Y + 20, 8, 112, 1.5, i % 2 ? '#2b3347' : '#161a26', ' stroke="#566083" stroke-opacity=".5"');
+    s += R(X + W - 26, Y + 20, 16, 86, 2, '#e9edf5', ' opacity=".9"') + vlines(X + W - 22, Y + 24, 78, 3, 5, '#8b94a8', 1);
+    s += R(X + 20, Y + 150, W * 0.52, 34, 4, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".6"') + R(X + 20, Y + 150, W * 0.52, 3, 1, a);
+    for (var j = 0; j < 2; j++) s += R(X + 20, Y + 196 + j * 22, W * 0.62, 10, 2, '#0b0e15', ' stroke="#3b4358"') + R(X + 20, Y + 196 + j * 22, 24, 10, 2, '#566083');
+    s += R(X + W - 94, Y + H - 78, 58, 58, 4, 'url(#' + id + 'dk)', ' stroke="#566083" stroke-opacity=".7"') + R(X + W - 94, Y + H - 78, 58, 3, 1, a) + T(X + W - 65, Y + H - 44, (c.socket || '').replace('LGA', ''), 13, a, { ls: 1 });
+    s += T(X + 40, Y + H - 12, (p.brand || '').toUpperCase(), 9, '#7c86a0', { a: 'start', ls: 2 });
+    return s;
+  };
+
+  function kindOf(p) {
+    if (p.cat === 'builds' || p.sub === 'build') return 'tower';
+    return DRAW[p.sub] ? p.sub : 'tower';
+  }
+  function svg(p, opt) {
+    opt = opt || {};
+    var id = 'a' + hash(p.id || p.name || 'x').toString(36);
+    var inner = (DRAW[kindOf(p)] || DRAW.tower)(p, id, opt);
+    return '<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-hidden="true"><defs>' + baseDefs(id) + '</defs>' +
+      (opt.studio === false ? '' : '<rect width="400" height="400" fill="url(#' + id + 'bg)"/>') + inner + '</svg>';
+  }
+  root.NVArt = { svg: svg, kindOf: kindOf };
+})(typeof window !== 'undefined' ? window : global);
+
+</script>
+<script>
+/* Nuvostack – واجهة المتجر (JavaScript عادي، بدون React وبدون سيرفر) */
+(function () {
+  'use strict';
+  var S = window.STORE, N = window.NV;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var A = window.NVApp = {};
+  var main;
+  // Demo-only local buyer database: stored in this browser's localStorage.
+  var BUYERS_KEY = 'nuvostack_demo_buyers_v1', SESSION_KEY = 'nuvostack_demo_session_v1';
+  var authUser = null;
+  function buyersGet() { try { var v = JSON.parse(localStorage.getItem(BUYERS_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (_) { return []; } }
+  function buyersSave(v) { localStorage.setItem(BUYERS_KEY, JSON.stringify(v)); }
+  function passwordDigest(value) {
+    // Hashes the password for this classroom/demo build; this is not production authentication.
+    if (window.crypto && crypto.subtle && window.TextEncoder) {
+      return crypto.subtle.digest('SHA-256', new TextEncoder().encode(value)).then(function (buf) {
+        return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+      });
+    }
+    var h = 2166136261; for (var i = 0; i < value.length; i++) { h ^= value.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return Promise.resolve('demo-' + (h >>> 0).toString(16));
+  }
+  function sessionSave(user) { authUser = user; localStorage.setItem(SESSION_KEY, user.email); }
+  function sessionLoad() { var email = localStorage.getItem(SESSION_KEY); authUser = email ? buyersGet().filter(function (u) { return u.email === email; })[0] || null : null; }
+  function authMessage(msg, type) { var box = $('#accountMsg'); if (box) { box.textContent = msg; box.className = 'account-msg show ' + (type || 'success'); } }
+  function viewAccount(route) {
+    if (authUser) {
+      main.innerHTML = crumbs([['حساب المشتري']]) + '<div class="account-wrap"><div class="account-card"><h1>حساب المشتري</h1><p class="account-sub">مرحباً بك في Nuvostack.</p><div class="account-user"><b>' + esc(authUser.full_name || authUser.email) + '</b><p>' + esc(authUser.email || '') + '</p><p>' + esc(authUser.phone || '') + '</p></div><p class="account-sub" style="margin-bottom:14px">حساب تجريبي محفوظ على هذا المتصفح.</p><button class="btn full" data-act="account-logout">تسجيل الخروج</button></div></div>'; return;
+    }
+    var register = route.q.mode === 'register';
+    main.innerHTML = crumbs([['حساب المشتري']]) + '<div class="account-wrap"><div class="account-card"><h1>' + (register ? 'إنشاء حساب مشتري' : 'تسجيل دخول المشترين') + '</h1><p class="account-sub">' + (register ? 'أنشئ حسابك لمتابعة مشترياتك.' : 'أهلاً بك مجدداً في Nuvostack.') + '</p>' +
+      '<div class="account-switch"><a class="' + (!register ? 'on' : '') + '" href="#/account">تسجيل الدخول</a><a class="' + (register ? 'on' : '') + '" href="#/account?mode=register">حساب جديد</a></div><div id="accountMsg" class="account-msg"></div>' +
+      '<form data-form="' + (register ? 'buyer-register' : 'buyer-login') + '" autocomplete="on">' +
+      (register ? '<div class="field"><label for="buyerName">الاسم الكامل</label><input id="buyerName" name="full_name" required minlength="3" autocomplete="name"><div class="err">اكتب الاسم الكامل</div></div><div class="field"><label for="buyerPhone">رقم الجوال (اختياري)</label><input id="buyerPhone" name="phone" type="tel" autocomplete="tel" placeholder="05xxxxxxxx"><div class="err"></div></div>' : '') +
+      '<div class="field"><label for="buyerEmail">البريد الإلكتروني</label><input id="buyerEmail" name="email" type="email" required autocomplete="email"><div class="err">أدخل بريداً إلكترونياً صحيحاً</div></div>' +
+      '<div class="field"><label for="buyerPassword">كلمة المرور</label><input id="buyerPassword" name="password" type="password" required minlength="6" autocomplete="' + (register ? 'new-password' : 'current-password') + '"><div class="err">كلمة المرور يجب أن تكون 6 أحرف على الأقل</div></div><button class="btn full" type="submit">' + (register ? 'إنشاء الحساب' : 'تسجيل الدخول') + '</button></form></div></div>';
+  }
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function ic(n, c) { return '<svg class="ic ' + (c || '') + '" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; }
+  function name(list, id) { var x = list.filter(function (i) { return i.id === id; })[0]; return x ? x.name : ''; }
+  function wa(text) { return 'https://wa.me/' + S.settings.whatsapp + '?text=' + encodeURIComponent(text); }
+
+  /* ------------------------------- رسومات بديلة للصور ------------------------------- */
+  var ART = {
+    build: '<rect x="62" y="22" width="76" height="156" rx="12" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><rect x="70" y="30" width="60" height="140" rx="7" fill="url(#ga)" opacity=".25"/><g fill="none" stroke="#22D3EE" stroke-width="3"><circle cx="88" cy="62" r="13"/><circle cx="88" cy="98" r="13"/><circle cx="88" cy="134" r="13"/></g><rect x="73" y="152" width="50" height="8" rx="3" fill="#1B2442" stroke="#7C4DFF"/><rect x="128" y="40" width="3" height="100" rx="2" fill="url(#ga)"/>',
+    cpu: '<rect x="55" y="55" width="90" height="90" rx="12" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><rect x="78" y="78" width="44" height="44" rx="6" fill="url(#ga)"/><path d="M75 40v15M100 40v15M125 40v15M75 145v15M100 145v15M125 145v15M40 75h15M40 100h15M40 125h15M145 75h15M145 100h15M145 125h15" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>',
+    mb: '<rect x="40" y="40" width="120" height="120" rx="8" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><rect x="58" y="58" width="38" height="38" rx="4" fill="url(#ga)"/><path d="M114 58v44M126 58v44M138 58v44" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/><rect x="58" y="114" width="84" height="10" rx="3" fill="#1B2442" stroke="#7C4DFF"/><rect x="58" y="132" width="84" height="10" rx="3" fill="#1B2442" stroke="#7C4DFF"/>',
+    ram: '<rect x="25" y="75" width="150" height="50" rx="6" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><g fill="url(#ga)"><rect x="40" y="86" width="22" height="28" rx="3"/><rect x="70" y="86" width="22" height="28" rx="3"/><rect x="100" y="86" width="22" height="28" rx="3"/><rect x="130" y="86" width="22" height="28" rx="3"/></g><path d="M35 125v12M55 125v12M75 125v12M95 125v12M115 125v12M135 125v12M155 125v12" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>',
+    gpu: '<rect x="22" y="68" width="156" height="64" rx="10" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><g fill="none" stroke="#22D3EE" stroke-width="3"><circle cx="70" cy="100" r="21"/><circle cx="130" cy="100" r="21"/></g><g fill="#22D3EE"><circle cx="70" cy="100" r="5"/><circle cx="130" cy="100" r="5"/></g><rect x="40" y="132" width="90" height="10" rx="2" fill="#7C4DFF"/>',
+    ssd: '<rect x="35" y="68" width="130" height="64" rx="10" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><rect x="48" y="80" width="54" height="40" rx="5" fill="url(#ga)"/><circle cx="137" cy="100" r="9" fill="none" stroke="#22D3EE" stroke-width="3"/>',
+    psu: '<rect x="35" y="55" width="130" height="90" rx="10" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><circle cx="100" cy="100" r="30" fill="none" stroke="#22D3EE" stroke-width="3"/><circle cx="100" cy="100" r="9" fill="url(#ga)"/><path d="M100 70v14M100 116v14M70 100h14M116 100h14" stroke="#7C4DFF" stroke-width="3" stroke-linecap="round"/>',
+    cooler: '<rect x="50" y="50" width="100" height="100" rx="14" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><circle cx="100" cy="100" r="36" fill="none" stroke="#22D3EE" stroke-width="3"/><circle cx="100" cy="100" r="9" fill="url(#ga)"/><path d="M100 64v18M100 118v18M64 100h18M118 100h18" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>',
+    monitor: '<rect x="28" y="42" width="144" height="94" rx="8" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><rect x="37" y="51" width="126" height="76" rx="4" fill="url(#ga)" opacity=".4"/><path d="M100 136v22M74 162h52" stroke="#7C4DFF" stroke-width="5" stroke-linecap="round"/>',
+    acc: '<rect x="72" y="38" width="56" height="124" rx="28" fill="#0B1020" stroke="#2F6BFF" stroke-width="3"/><path d="M100 38v52M72 90h56" stroke="#22D3EE" stroke-width="3"/><rect x="95" y="56" width="10" height="22" rx="5" fill="url(#ga)"/>'
+  };
+  function kindOf(p) { return window.NVArt.kindOf(p); }
+  function art(kind, opt) {
+    var tw = kind === 'build' || kind === 'tower';
+    return window.NVArt.svg({ id: 'k-' + kind, cat: tw ? 'builds' : 'parts', sub: tw ? undefined : kind, tier: 'mid', name: '', brand: 'Nuvostack', compat: {}, specs: {}, partsList: [] }, opt);
+  }
+  function imgTag(p, i) {
+    var src = p.images && p.images[i || 0];
+    if (!src) return window.NVArt.svg(p);
+    return '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="NVApp.imgFail(this,\'' + esc(p.id) + '\')">';
+  }
+  A.imgFail = function (el, id) { var p = N.byId(id); el.outerHTML = p ? window.NVArt.svg(p) : ''; };
+
+  /* ------------------------------------- مكونات ------------------------------------- */
+  function shortSpec(p) {
+    if (p.partsList) {
+      var cpu = p.partsList.filter(function (x) { return x.sub === 'cpu'; })[0];
+      var gpu = p.partsList.filter(function (x) { return x.sub === 'gpu'; })[0];
+      return (cpu ? cpu.name.replace(/^(AMD|Intel) (Core )?/, '') : '') + ' · ' + (gpu ? gpu.name.replace(/^(MSI|ASUS|Gigabyte|Sapphire) (DUAL |PULSE |EAGLE OC |VENTUS \dX? )?(GeForce |Radeon )?/, '').replace(/ ?(VENTUS|EAGLE).*$/, '').replace(/ \d+G$/, '') : 'كرت مدمج');
+    }
+    return '';
+  }
+  function card(p) {
+    var badge = p.cat === 'refurb' ? '<span class="tag t-ref">مجدد ' + esc(p.grade || '') + '</span>' :
+      p.cat === 'used' ? '<span class="tag t-used">مستعمل ' + esc(p.grade || '') + '</span>' :
+      (p.oldPrice ? '<span class="tag t-sale">-' + Math.round((1 - p.price / p.oldPrice) * 100) + '%</span>' : '');
+    var top = p.cat === 'builds' ? name(S.tiers, p.tier) : (p.brand || '');
+    return '<article class="card"><a class="card-img" href="#/p/' + p.id + '" aria-label="' + esc(p.name) + '">' + badge + imgTag(p) + '</a><div class="card-b">' +
+      '<div class="card-brand">' + esc(top) + '</div><h3><a href="#/p/' + p.id + '">' + esc(p.name) + '</a></h3>' +
+      (p.cat === 'builds' ? '<p class="card-spec"><bdi>' + esc(shortSpec(p)) + '</bdi></p>' : '') +
+      '<div class="card-f"><div class="price">' + N.money(p.price) + (p.oldPrice ? '<s>' + N.money(p.oldPrice) + '</s>' : '') + '</div>' +
+      '<button class="add" data-act="add" data-id="' + p.id + '" aria-label="أضف ' + esc(p.name) + ' للسلة"' + (p.stock <= 0 ? ' disabled' : '') + '>' + ic('cart') + '</button></div>' +
+      (p.stock <= 0 ? '<div class="oos">غير متوفر حالياً</div>' : '') + '</div></article>';
+  }
+  function grid(list) { return '<div class="grid">' + list.map(card).join('') + '</div>'; }
+  function crumbs(arr) { return '<nav class="crumbs wrap" aria-label="مسار التنقل"><a href="#/">الرئيسية</a>' + arr.map(function (c) { return ' / ' + (c[1] ? '<a href="' + c[1] + '">' + esc(c[0]) + '</a>' : esc(c[0])); }).join('') + '</nav>'; }
+
+  var toastT;
+  function toast(msg) { var t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 2000); }
+  A.toast = toast;
+  function badge() { var n = N.cartCount(); var b = $('#cartN'); if (b) { b.textContent = n; b.style.display = n ? 'grid' : 'none'; } }
+
+  /* ----------------------------------- الهيكل العام ----------------------------------- */
+  function chrome() {
+    $('#notice').innerHTML = S.settings.demoNotice ? '<div class="n">متجر تجريبي: المنتجات والأسعار أمثلة، ويُستبدل بها بياناتك الحقيقية من ملف js/data.js</div>' : '';
+    $('#hdr').innerHTML =
+      '<div class="scrim" id="scrim" data-act="closeMenu"></div>' +
+      '<div class="topbar"><div class="wrap"><span>' + ic('shield', 'sm') + ' ضمان على كل شيء حتى المستعمل</span><span>' + ic('truck', 'sm') + ' شحن مؤمّن ومجاني للطلبات فوق ' + N.money(S.settings.shipping.freeOver) + '</span></div></div>' +
+      '<div class="wrap hdr-main"><button class="ibtn menu-btn" data-act="menu" aria-label="القائمة">' + ic('menu') + '</button>' +
+      '<a class="logo" href="#/" aria-label="الرئيسية"><span class="mark">N</span><span>' + esc(S.settings.name) + '</span></a>' +
+      '<form class="search" id="sform" role="search" autocomplete="off"><label class="sr" for="q">ابحث</label><input id="q" type="search" placeholder="ابحث عن قطعة أو تجميعة…"><button aria-label="بحث">' + ic('search') + '</button><div class="sugg" id="sugg"></div></form>' +
+      '<div class="hact"><a class="ibtn" href="#/account" aria-label="حساب المشتري" title="حساب المشتري">' + ic('user') + '</a><a class="ibtn" href="#/cart" aria-label="السلة">' + ic('cart') + '<span class="n" id="cartN"></span></a></div></div>' +
+      '<div class="wrap"><nav class="nav" id="nav" aria-label="التصفح">' +
+      '<a href="#/shop?cat=builds" data-nav="builds">تجميعات</a><a href="#/shop?cat=parts" data-nav="parts">قطع</a><a href="#/shop?cat=refurb" data-nav="refurb">مجدد</a><a href="#/shop?cat=used" data-nav="used">مستعمل</a>' +
+      '<a href="#/builder" data-nav="builder">صمّم تجميعتك</a><a href="#/service" data-nav="service">الصيانة والاستبدال</a><a href="#/warranty" data-nav="warranty">الضمان</a><a href="#/account" data-nav="account">حساب المشتري</a></nav></div>';
+    var f = S.settings;
+    $('#footer').innerHTML = '<div class="wrap"><div class="cols"><div><div class="logo" style="color:#fff;margin-bottom:10px"><span class="mark">N</span><span>' + esc(f.name) + '</span></div><p>' + esc(f.tagline) + '. نفحص كل قطعة قبل البيع ونضمنها بعده.</p></div>' +
+      '<div><h4>تسوّق</h4><a href="#/shop?cat=builds">التجميعات</a><a href="#/shop?cat=parts">قطع الكمبيوتر</a><a href="#/shop?cat=refurb">المجدد</a><a href="#/shop?cat=used">المستعمل</a></div>' +
+      '<div><h4>خدماتنا</h4><a href="#/builder">صمّم تجميعتك</a><a href="#/service">الصيانة والترقية</a><a href="#/service?t=trade">استبدال قطعك القديمة</a><a href="#/warranty">الضمان والفحص</a></div>' +
+      '<div><h4>تواصل معنا</h4><a href="' + wa('السلام عليكم، عندي استفسار') + '" target="_blank" rel="noopener">واتساب</a><a href="mailto:' + esc(f.email) + '">' + esc(f.email) + '</a><a href="#/orders">طلباتي</a></div></div>' +
+      '<div class="copy"><span>© ' + new Date().getFullYear() + ' ' + esc(f.name) + '. جميع الحقوق محفوظة.</span><span>الأسعار شاملة ضريبة القيمة المضافة ' + Math.round(f.vat * 100) + '%</span></div></div>';
+    badge();
+  }
+
+  function markNav(route) { $$('#nav a').forEach(function (a) { var k = a.getAttribute('data-nav'); var on = (route.seg[0] === 'shop' && route.q.cat === k) || route.seg[0] === k; a.classList.toggle('on', on); }); }
+
+  /* ------------------------------------ الصفحة الرئيسية ------------------------------------ */
+  var F = { budget: 5000, use: 'gaming' }, homeTier = 'eco';
+
+  function finderMatch() {
+    var all = N.products().filter(function (p) { return p.cat === 'builds' && p.use.indexOf(F.use) >= 0; });
+    var ok = all.filter(function (p) { return p.price <= F.budget; }).sort(function (a, b) { return b.price - a.price; });
+    return { ok: ok, cheapest: all.slice().sort(function (a, b) { return a.price - b.price; })[0] };
+  }
+  function finderResult() {
+    var m = finderMatch(), t = $('#fres'); if (!t) return;
+    var link = '#/shop?cat=builds&max=' + F.budget + '&use=' + F.use;
+    if (m.ok.length) {
+      var b = m.ok[0];
+      t.innerHTML = '<div><b>' + esc(b.name) + '</b><small><bdi>' + esc(shortSpec(b)) + '</bdi></small></div><div class="price">' + N.money(b.price) + '</div>';
+      $('#fgo').textContent = 'عرض ' + m.ok.length + ' تجميعة ضمن ميزانيتك';
+    } else {
+      t.innerHTML = '<div><b>لا توجد تجميعة بهذه الميزانية</b><small>' + (m.cheapest ? 'أقل سعر متاح ' + N.money(m.cheapest.price) : 'لا توجد تجميعات لهذا الاستخدام') + '</small></div>';
+      $('#fgo').textContent = 'تصفح كل التجميعات';
+    }
+    $('#fgo').setAttribute('href', m.ok.length ? link : '#/shop?cat=builds');
+  }
+
+  function viewHome() {
+    var tiles = S.categories.map(function (c) { return '<a class="tile" href="#/shop?cat=' + c.id + '">' + ic(c.icon) + c.name + '<small>' + esc(c.desc) + '</small></a>'; }).join('') +
+      '<a class="tile" href="#/builder">' + ic('tune') + 'صمّم تجميعتك<small>فحص توافق تلقائي</small></a><a class="tile" href="#/service">' + ic('wrench') + 'الصيانة<small>وترقية واستبدال</small></a>';
+    var bl = N.products().filter(function (p) { return p.cat === 'builds'; });
+    var feat = N.products().filter(function (p) { return p.cat === 'parts' && p.featured; }).slice(0, 8);
+    var tiersTabs = S.tiers.map(function (t) { return '<button data-act="tier" data-t="' + t.id + '" class="' + (t.id === homeTier ? 'on' : '') + '">' + t.name + '</button>'; }).join('');
+    var presets = [3000, 5000, 8000, 12000, 20000].map(function (v) { return '<button class="chip" data-act="budget" data-v="' + v + '">' + v.toLocaleString('en-US') + '</button>'; }).join('');
+    var uses = S.uses.map(function (u) { return '<button class="chip ' + (u.id === F.use ? 'on' : '') + '" data-act="use" data-u="' + u.id + '">' + u.name + '</button>'; }).join('');
+    main.innerHTML =
+      '<section class="hero"><div class="wrap"><div><h1>ابنِ جهازك بثقة</h1><p class="lead">تجميعات وقطع جديدة ومجددة ومستعملة، كلها مفحوصة ومضمونة، ومعها صيانة وترقية في مكان واحد.</p>' +
+      '<div class="finder"><h2>كم ميزانيتك؟ نرشّح لك التجميعة</h2><div class="fbud"><b id="fval">' + F.budget.toLocaleString('en-US') + '</b><span>' + S.settings.currency + '</span></div>' +
+      '<input type="range" id="frange" min="2000" max="25000" step="500" value="' + F.budget + '" aria-label="الميزانية"><div class="chips" id="fpre">' + presets + '</div>' +
+      '<div class="chips" id="fuse">' + uses + '</div><div class="fres" id="fres"></div><a class="btn full" id="fgo" href="#/shop?cat=builds">عرض التجميعات</a></div></div>' +
+      '<div class="hero-art" aria-hidden="true">' + art('build') + '</div></div></section>' +
+      '<section class="sec"><div class="wrap"><div class="tiles">' + tiles + '</div></div></section>' +
+      '<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-h"><div><h2>تجميعات جاهزة</h2><p>مجمّعة ومختبرة وجاهزة للتشغيل</p></div><a class="link" href="#/shop?cat=builds">كل التجميعات</a></div>' +
+      '<div class="tabs" id="ttabs">' + tiersTabs + '</div><div id="tgrid"></div></div></section>' +
+      '<section class="sec trust"><div class="wrap"><div class="cols3">' +
+      '<div class="tcard">' + ic('shield') + '<div><h3>ضمان على كل شيء</h3><p>حتى المستعمل بفترة فحص واستبدال تحميك من العيوب الخفية.</p></div></div>' +
+      '<div class="tcard">' + ic('tune') + '<div><h3>فحص وتوافق تلقائي</h3><p>أداة تصميم التجميعة تمنعك من اختيار قطع غير متوافقة.</p></div></div>' +
+      '<div class="tcard">' + ic('wrench') + '<div><h3>ورشة وصيانة داخلية</h3><p>تنظيف وتغيير معجون وترقية ودعم بعد البيع.</p></div></div></div></div></section>' +
+      '<section class="sec"><div class="wrap"><div class="sec-h"><div><h2>قطع الأكثر طلباً</h2></div><a class="link" href="#/shop?cat=parts">كل القطع</a></div>' + grid(feat) + '</div></section>' +
+      '<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-h"><div><h2>كيف نجدد الأجهزة والقطع</h2><p>كل جهاز مجدد يمر بهذه المراحل قبل أن يُعرض</p></div></div>' +
+      '<ol class="steps"><li>الاستلام والتحقق</li><li>فحص شامل</li><li>تنظيف داخلي</li><li>تجديد المعجون والمراوح</li><li>اختبار ضغط</li><li>تصوير وتوثيق</li><li>بيع بضمان</li></ol></div></section>' +
+      '<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta-band"><div><h2>عندك قطع قديمة؟</h2><p>نقيّمها ونخصم قيمتها من جهازك الجديد (برنامج الاستبدال).</p></div><a class="btn" href="#/service?t=trade">قيّم قطعتك</a></div></div></section>';
+    function drawTier() { var l = bl.filter(function (p) { return p.tier === homeTier; }); $('#tgrid').innerHTML = l.length ? grid(l) : '<div class="empty">لا توجد تجميعات في هذه الفئة بعد.</div>'; }
+    drawTier(); finderResult();
+    var r = $('#frange'); r.addEventListener('input', function () { F.budget = Number(r.value); $('#fval').textContent = F.budget.toLocaleString('en-US'); finderResult(); });
+    A.drawTier = drawTier;
+  }
+
+  /* ---------------------------------------- المتجر ---------------------------------------- */
+  function hashOf(q) { var s = Object.keys(q).filter(function (k) { return q[k] !== '' && q[k] != null && q[k] !== false; }).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(q[k]); }).join('&'); return '#/shop' + (s ? '?' + s : ''); }
+  function setQ(route, patch) { var q = {}; Object.keys(route.q).forEach(function (k) { q[k] = route.q[k]; }); Object.keys(patch).forEach(function (k) { q[k] = patch[k]; }); if (!('n' in patch)) delete q.n; location.hash = hashOf(q); }
+
+  function viewShop(route) {
+    var q = route.q, base = { cat: q.cat, sub: q.sub, tier: q.tier, use: q.use, q: q.q, min: q.min, max: q.max, brand: q.brand, stock: q.stock };
+    var list = N.sortProducts(N.filterProducts(base), q.sort);
+    var catList = N.filterProducts({ cat: q.cat, sub: q.sub, tier: q.tier, use: q.use, q: q.q });
+    var brands = {}; catList.forEach(function (p) { if (p.brand) brands[p.brand] = (brands[p.brand] || 0) + 1; });
+    var n = Number(q.n) || 12, shown = list.slice(0, n);
+    var title = q.q ? 'نتائج البحث عن «' + q.q + '»' : (q.cat ? name(S.categories, q.cat) : 'كل المنتجات');
+    if (q.sub) title = name(S.subs, q.sub);
+    var cats = '<a class="f ' + (!q.cat ? 'on' : '') + '" href="' + hashOf({ q: q.q }) + '">كل المنتجات</a>' + S.categories.map(function (c) {
+      var cnt = N.filterProducts({ cat: c.id, q: q.q }).length;
+      var inner = '<a class="f ' + (q.cat === c.id && !q.sub ? 'on' : '') + '" href="' + hashOf({ cat: c.id, q: q.q }) + '"><span>' + c.name + '</span><span>' + cnt + '</span></a>';
+      if (c.id === 'parts' && q.cat === 'parts') inner += S.subs.map(function (s) { return '<a class="f ' + (q.sub === s.id ? 'on' : '') + '" style="padding-inline-start:22px" href="' + hashOf({ cat: 'parts', sub: s.id, q: q.q }) + '"><span>' + s.name + '</span></a>'; }).join('');
+      if (c.id === 'builds' && q.cat === 'builds') inner += S.tiers.map(function (t) { return '<a class="f ' + (q.tier === t.id ? 'on' : '') + '" style="padding-inline-start:22px" href="' + hashOf({ cat: 'builds', tier: t.id, q: q.q }) + '"><span>' + t.name + '</span></a>'; }).join('');
+      return inner;
+    }).join('');
+    var sel = q.brand ? q.brand.split(',') : [];
+    var brandHtml = Object.keys(brands).sort().map(function (b) { return '<label class="ck"><input type="checkbox" data-brand="' + esc(b) + '"' + (sel.indexOf(b) >= 0 ? ' checked' : '') + '> <bdi>' + esc(b) + '</bdi> (' + brands[b] + ')</label>'; }).join('');
+    main.innerHTML = crumbs([[title]]) +
+      '<div class="wrap shop"><aside class="side" id="side"><button class="ibtn x" style="background:#EEF1FA;color:var(--ink);display:none" id="sx" data-act="filters" aria-label="إغلاق">' + ic('close') + '</button>' +
+      '<h3>الأقسام</h3>' + cats + '<h3>السعر (' + S.settings.currency + ')</h3><div class="row2"><input type="number" inputmode="numeric" placeholder="من" data-sf="min" value="' + esc(q.min || '') + '" aria-label="أقل سعر"><input type="number" inputmode="numeric" placeholder="إلى" data-sf="max" value="' + esc(q.max || '') + '" aria-label="أعلى سعر"></div>' +
+      (brandHtml ? '<h3>الماركة</h3>' + brandHtml : '') + '<h3>التوفر</h3><label class="ck"><input type="checkbox" data-sf="stock"' + (q.stock ? ' checked' : '') + '> المتوفر فقط</label>' +
+      '<div style="margin-top:16px"><button class="btn full sm" data-act="filters">عرض النتائج</button></div></aside>' +
+      '<section><div class="bar"><div><h1 style="font-size:24px">' + esc(title) + '</h1><span style="color:var(--sub)">' + list.length + ' منتج</span></div><div style="display:flex;gap:8px"><button class="btn alt sm fbtn" data-act="filters">' + ic('filter', 'sm') + ' تصفية</button>' +
+      '<select data-sf="sort" aria-label="الترتيب"><option value="">الأكثر طلباً</option><option value="price-asc"' + (q.sort === 'price-asc' ? ' selected' : '') + '>الأقل سعراً</option><option value="price-desc"' + (q.sort === 'price-desc' ? ' selected' : '') + '>الأعلى سعراً</option><option value="name"' + (q.sort === 'name' ? ' selected' : '') + '>الاسم</option></select></div></div>' +
+      (shown.length ? grid(shown) : '<div class="empty"><h3>ما لقينا منتجات مطابقة</h3><p>جرّب تقليل الفلاتر أو البحث بكلمة أخرى.</p><p style="margin-top:12px"><a class="btn sm" href="#/shop">عرض كل المنتجات</a></p></div>') +
+      (list.length > n ? '<div style="text-align:center;margin-top:20px"><button class="btn alt" data-act="more" data-n="' + (n + 12) + '">عرض المزيد (' + (list.length - n) + ')</button></div>' : '') + '</section></div>';
+    A.route = route;
+  }
+
+  /* ----------------------------------------- المنتج ----------------------------------------- */
+  var pdpTab = 'specs';
+  function viewProduct(route) {
+    var p = N.byId(route.seg[1]);
+    if (!p) return viewNotFound();
+    var catn = name(S.categories, p.cat), out = p.stock <= 0;
+    var imgs = p.images.length ? p.images : [null];
+    var thumbs = p.images.length > 1 ? '<div class="thumbs">' + p.images.map(function (s, i) { return '<button data-act="gal" data-i="' + i + '" class="' + (i === 0 ? 'on' : '') + '" aria-label="صورة ' + (i + 1) + '"><img src="' + esc(s) + '" alt=""></button>'; }).join('') + '</div>' : '';
+    var bds = '<span class="bd g">' + ic('shield', 'sm') + esc(p.warranty || 'ضمان المتجر') + '</span>' +
+      (p.cat === 'refurb' ? '<span class="bd g">مجدد · درجة ' + esc(p.grade || '') + '</span>' : '') + (p.cat === 'used' ? '<span class="bd a">مستعمل · درجة ' + esc(p.grade || '') + '</span>' : '') +
+      (p.stock > 0 && p.stock <= 3 ? '<span class="bd a">متبقي ' + p.stock + '</span>' : '') + (p.stock > 3 ? '<span class="bd">متوفر</span>' : '');
+    var specs = Object.keys(p.specs).map(function (k) { return '<div class="kv"><span>' + esc(k) + '</span><span><bdi>' + esc(p.specs[k]) + '</bdi></span></div>'; }).join('') || '<p style="padding:14px;color:var(--sub)">لا توجد مواصفات مضافة بعد.</p>';
+    var tabs = [['specs', 'المواصفات', specs]];
+    if (p.partsList) tabs.push(['parts', 'مكونات التجميعة', '<div class="plist">' + p.partsList.map(function (x) { return '<a href="#/p/' + x.id + '"><span><bdi>' + esc(x.name) + '</bdi></span><span>' + N.money(x.price) + '</span></a>'; }).join('') + '<div class="kv"><span>رسوم التجميع والاختبار</span><span>' + N.money(S.settings.assemblyFee) + '</span></div></div>']);
+    if (p.inspection) tabs.push(['insp', 'تقرير الفحص', '<div class="plist">' + p.inspection.map(function (x) { return '<div class="kv" style="justify-content:flex-start;gap:10px"><span style="color:var(--green)">' + ic('check', 'sm') + '</span><span style="font-weight:500">' + esc(x) + '</span></div>'; }).join('') + '</div>']);
+    tabs.push(['warr', 'الضمان', '<div class="kv"><span>ضمان هذا المنتج</span><span>' + esc(p.warranty || '') + '</span></div>' + S.settings.warranty.map(function (w) { return '<div class="kv"><span>' + esc(w.type) + '</span><span>' + esc(w.term) + '</span></div>'; }).join('')]);
+    if (!tabs.some(function (t) { return t[0] === pdpTab; })) pdpTab = 'specs';
+    var rel = N.products().filter(function (x) { return x.id !== p.id && x.cat === p.cat && (p.cat === 'builds' ? x.tier !== undefined : x.sub === p.sub); }).slice(0, 4);
+    var crumb = [[catn, '#/shop?cat=' + p.cat]]; if (p.sub && p.cat === 'parts') crumb.push([name(S.subs, p.sub), '#/shop?cat=parts&sub=' + p.sub]); crumb.push([p.name]);
+    main.innerHTML = crumbs(crumb) + '<div class="wrap has-sticky"><div class="pdp"><div><div class="gal-main" id="gmain">' + imgTag(p, 0) + '</div>' + thumbs + '</div><div>' +
+      '<div style="color:var(--sub);font-size:14px">' + esc(p.brand || '') + '</div><h1><bdi>' + esc(p.name) + '</bdi></h1>' +
+      '<div class="pprice">' + N.money(p.price) + (p.oldPrice ? '<s>' + N.money(p.oldPrice) + '</s>' : '') + '</div><div class="badges">' + bds + '</div>' +
+      (p.desc ? '<p style="color:var(--sub);margin-bottom:10px">' + esc(p.desc) + '</p>' : '') +
+      (p.highlights ? '<ul style="margin:0 0 10px;padding-inline-start:20px">' + p.highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') +
+      '<div class="buy"><div class="qty"><button data-act="pq" data-d="-1" aria-label="أنقص">' + ic('minus', 'sm') + '</button><span id="pqty">1</span><button data-act="pq" data-d="1" aria-label="زد">' + ic('plus', 'sm') + '</button></div>' +
+      '<button class="btn" data-act="addq" data-id="' + p.id + '"' + (out ? ' disabled' : '') + '>' + ic('cart') + (out ? 'غير متوفر' : 'أضف للسلة') + '</button><button class="btn alt" data-act="buynow" data-id="' + p.id + '"' + (out ? ' disabled' : '') + '>اشترِ الآن</button></div>' +
+      (p.cat === 'builds' ? '<a class="btn alt full" href="#/builder?build=' + p.id + '">' + ic('tune') + ' خصّص هذه التجميعة</a>' : '') +
+      '<p style="margin-top:12px"><a class="link" target="_blank" rel="noopener" href="' + wa('السلام عليكم، أبي أستفسر عن: ' + p.name) + '">' + ic('chat', 'sm') + ' اسأل عن هذا المنتج عبر واتساب</a></p></div></div>' +
+      '<div class="tabs2" role="tablist">' + tabs.map(function (t) { return '<button role="tab" data-act="ptab" data-t="' + t[0] + '" class="' + (t[0] === pdpTab ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="tabp" id="tabp">' + tabs.filter(function (t) { return t[0] === pdpTab; })[0][2] + '</div>' +
+      (rel.length ? '<div class="sec-h" style="margin-top:34px"><h2 style="font-size:22px">منتجات مشابهة</h2></div>' + grid(rel) : '') + '</div>' +
+      '<div class="sticky-buy"><div class="price">' + N.money(p.price) + '</div><button class="btn" data-act="add" data-id="' + p.id + '"' + (out ? ' disabled' : '') + '>أضف للسلة</button></div>';
+    A.cur = p; A.tabs = tabs; A.qty = 1;
+  }
+
+  /* ------------------------------------------ السلة ------------------------------------------ */
+  var couponCode = '';
+  function viewCart() {
+    var t = N.cartTotals(couponCode);
+    if (!t.lines.length) { main.innerHTML = crumbs([['السلة']]) + '<div class="wrap" style="padding-bottom:50px"><div class="empty"><h2>سلتك فارغة</h2><p>ابدأ بتصفح التجميعات أو القطع.</p><p style="margin-top:14px"><a class="btn" href="#/shop?cat=builds">تصفح التجميعات</a> <a class="btn alt" href="#/builder">صمّم تجميعتك</a></p></div></div>'; return; }
+    var lines = t.lines.map(function (l) {
+      var th = l.type === 'p' ? imgTag(l.product) : art('build');
+      return '<div class="line"><a class="th" href="' + (l.type === 'p' ? '#/p/' + l.id : '#/builder') + '">' + th + '</a><div><b><bdi>' + esc(l.name) + '</bdi></b>' +
+        (l.parts ? '<small><bdi>' + esc(l.parts.join(' + ')) + '</bdi></small>' : '<small>' + N.money(l.unit) + ' للقطعة</small>') +
+        '<div class="qty" style="margin-top:8px;width:max-content"><button data-act="cq" data-k="' + l.key + '" data-d="-1" aria-label="أنقص">' + ic('minus', 'sm') + '</button><span>' + l.qty + '</span><button data-act="cq" data-k="' + l.key + '" data-d="1" aria-label="زد">' + ic('plus', 'sm') + '</button></div></div>' +
+        '<div style="text-align:left"><div class="price">' + N.money(l.total) + '</div><button class="btn alt sm" style="margin-top:8px" data-act="rm" data-k="' + l.key + '" aria-label="حذف">' + ic('trash', 'sm') + ' حذف</button></div></div>';
+    }).join('');
+    main.innerHTML = crumbs([['السلة']]) + '<div class="wrap two"><div class="box"><h1 style="font-size:22px;margin-bottom:6px">سلة التسوق</h1>' + lines + '</div>' + summary(t, true) + '</div>';
+  }
+  function summary(t, withCoupon) {
+    return '<aside class="box sum sticky"><h2 style="font-size:19px;margin-bottom:10px">ملخص الطلب</h2>' +
+      '<div class="kv"><span>المجموع</span><span>' + N.money(t.subtotal) + '</span></div>' + (t.discount ? '<div class="kv"><span>خصم (' + esc(t.coupon) + ')</span><span style="color:var(--green)">- ' + N.money(t.discount) + '</span></div>' : '') +
+      '<div class="kv"><span>الشحن والتغليف المؤمّن</span><span>' + (t.shipping ? N.money(t.shipping) : 'مجاني') + '</span></div>' +
+      '<div class="kv tot"><span>الإجمالي</span><span>' + N.money(t.total) + '</span></div><div class="kv"><span>منها ضريبة القيمة المضافة</span><span>' + N.money(t.vat) + '</span></div>' +
+      (withCoupon ? '<form data-form="coupon" style="display:flex;gap:8px;margin:14px 0"><input name="c" placeholder="كود الخصم" value="' + esc(couponCode) + '" aria-label="كود الخصم"><button class="btn dark sm">تطبيق</button></form><a class="btn full" href="#/checkout">إتمام الطلب</a><p style="margin-top:10px"><a class="link" href="#/shop">متابعة التسوق</a></p>' : '') + '</aside>';
+  }
+
+  /* ----------------------------------------- إتمام الطلب ----------------------------------------- */
+  function viewCheckout() {
+    var t = N.cartTotals(couponCode);
+    if (!t.lines.length) { location.hash = '#/cart'; return; }
+    var saved = N.LS.get('nv_customer', {});
+    function fld(id, label, type, ph) { return '<div class="field" data-f="' + id + '"><label for="' + id + '">' + label + '</label><input id="' + id + '" name="' + id + '" type="' + (type || 'text') + '" placeholder="' + (ph || '') + '" value="' + esc(saved[id] || '') + '"><div class="err"></div></div>'; }
+    var pays = [['mada', 'مدى'], ['card', 'بطاقة ائتمانية'], ['apple', 'Apple Pay'], ['stc', 'STC Pay'], ['bank', 'تحويل بنكي'], ['cod', 'الدفع عند الاستلام']].map(function (x, i) { return '<label class="pay"><input type="radio" name="pay" value="' + x[0] + '"' + (i === 0 ? ' checked' : '') + '> ' + x[1] + '</label>'; }).join('');
+    main.innerHTML = crumbs([['السلة', '#/cart'], ['إتمام الطلب']]) + '<div class="wrap two"><form class="box" data-form="checkout" novalidate><h1 style="font-size:22px;margin-bottom:14px">بيانات التوصيل</h1>' +
+      '<div class="row2">' + fld('name', 'الاسم الكامل') + fld('phone', 'رقم الجوال', 'tel', '05xxxxxxxx') + '</div><div class="row2">' + fld('city', 'المدينة') + fld('district', 'الحي') + '</div>' + fld('address', 'العنوان (الشارع، رقم المبنى)') +
+      '<div class="field"><label for="notes">ملاحظات (اختياري)</label><textarea id="notes" name="notes"></textarea></div><h2 style="font-size:18px;margin:6px 0 10px">طريقة الدفع</h2>' + pays +
+      '<div class="note" style="margin:12px 0">' + esc(S.settings.checkoutNote) + '</div><button class="btn full">تأكيد الطلب · ' + N.money(t.total) + '</button></form>' + summary(t, false) + '</div>';
+  }
+
+  function viewOrder(route) {
+    var o = N.orderGet(route.seg[1]);
+    if (!o) return viewNotFound();
+    var pay = { mada: 'مدى', card: 'بطاقة ائتمانية', apple: 'Apple Pay', stc: 'STC Pay', bank: 'تحويل بنكي', cod: 'الدفع عند الاستلام' }[o.pay] || o.pay;
+    var msg = 'السلام عليكم، طلب جديد رقم ' + o.no + '\n' + o.lines.map(function (l) { return '• ' + l.name + ' × ' + l.qty + ' = ' + N.money(l.total); }).join('\n') + '\nالإجمالي: ' + N.money(o.total) + '\nالدفع: ' + pay + '\nالاسم: ' + o.customer.name + '\nالجوال: ' + o.customer.phone + '\nالعنوان: ' + o.customer.city + ' - ' + o.customer.district + ' - ' + o.customer.address;
+    main.innerHTML = '<div class="wrap" style="max-width:720px;padding:40px 14px 60px;text-align:center"><div class="ok">' + ic('check') + '</div><h1 style="font-size:28px">تم تسجيل طلبك</h1><p style="color:var(--sub);margin:6px 0 20px">رقم الطلب <b style="color:var(--ink)">' + esc(o.no) + '</b>. أرسل الطلب عبر واتساب لنؤكده معك ونرتب الدفع.</p>' +
+      '<div class="box" style="text-align:right;margin-bottom:16px">' + o.lines.map(function (l) { return '<div class="kv"><span><bdi>' + esc(l.name) + '</bdi> × ' + l.qty + '</span><span>' + N.money(l.total) + '</span></div>'; }).join('') +
+      '<div class="kv"><span>الشحن</span><span>' + (o.shipping ? N.money(o.shipping) : 'مجاني') + '</span></div><div class="kv tot" style="font:800 18px var(--fh)"><span>الإجمالي</span><span>' + N.money(o.total) + '</span></div><div class="kv"><span>طريقة الدفع</span><span>' + pay + '</span></div><div class="kv"><span>التوصيل إلى</span><span>' + esc(o.customer.city + '، ' + o.customer.district) + '</span></div></div>' +
+      '<a class="btn wa" target="_blank" rel="noopener" href="' + wa(msg) + '">' + ic('chat') + ' أرسل الطلب عبر واتساب</a> <a class="btn alt" href="#/">العودة للرئيسية</a></div>';
+  }
+  function viewOrders() {
+    var l = N.orders();
+    main.innerHTML = crumbs([['طلباتي']]) + '<div class="wrap" style="padding-bottom:50px;max-width:820px"><h1 style="font-size:24px;margin:10px 0 14px">طلباتي</h1>' + (l.length ? l.map(function (o) { return '<a class="box" style="display:flex;justify-content:space-between;margin-bottom:10px" href="#/order/' + o.no + '"><span><b>' + o.no + '</b><br><small style="color:var(--sub)">' + new Date(o.date).toLocaleDateString('ar-SA') + ' · ' + o.lines.length + ' منتج</small></span><span><b>' + N.money(o.total) + '</b><br><small style="color:var(--green)">' + esc(o.status) + '</small></span></a>'; }).join('') : '<div class="empty">لا توجد طلبات على هذا الجهاز بعد.</div>') + '</div>';
+  }
+
+  /* ------------------------------------ أداة تصميم التجميعة ------------------------------------ */
+  var SLOTS = [['cpu', 'المعالج'], ['mb', 'اللوحة الأم'], ['ram', 'الرامات'], ['gpu', 'كرت الشاشة', 1], ['ssd', 'التخزين'], ['psu', 'مزود الطاقة'], ['case', 'العلبة'], ['cooler', 'المبرد', 1]];
+  var B = { sel: {}, assemble: true };
+  function viewBuilder(route) {
+    if (route.q.build) { var bp = N.byId(route.q.build); if (bp && bp.partsList) { B.sel = {}; bp.partsList.forEach(function (x) { B.sel[x.sub] = x.id; }); } location.replace('#/builder'); return; }
+    var P = N.selParts(B.sel), chk = N.checkBuild(B.sel, B.assemble);
+    var slots = SLOTS.map(function (s) {
+      var k = s[0], cur = P[k];
+      var opts = N.products().filter(function (p) { return p.cat === 'parts' && p.sub === k; }).map(function (p) {
+        var r = N.reason(k, p, P), dis = (r || p.stock <= 0) && p.id !== B.sel[k];
+        return '<option value="' + p.id + '"' + (B.sel[k] === p.id ? ' selected' : '') + (dis ? ' disabled' : '') + '>' + esc(p.name) + ' — ' + N.money(p.price) + (r && p.id !== B.sel[k] ? ' (غير متوافق: ' + r + ')' : '') + (p.stock <= 0 ? ' (نفد)' : '') + '</option>';
+      }).join('');
+      return '<div class="slot"><label for="s-' + k + '">' + s[1] + (s[2] ? ' <span class="opt">(اختياري)</span>' : '') + '</label><select id="s-' + k + '" data-slot="' + k + '"><option value="">' + (s[2] ? 'بدون' : '— اختر —') + '</option>' + opts + '</select>' +
+        (cur ? '<div class="pp"><a class="link" href="#/p/' + cur.id + '">تفاصيل</a><span>' + N.money(cur.price) + '</span></div>' : '') + '</div>';
+    }).join('');
+    var msgs = chk.errors.map(function (m) { return '<div class="chk e">✕ <span>' + esc(m) + '</span></div>'; }).join('') + chk.warns.map(function (m) { return '<div class="chk w">! <span>' + esc(m) + '</span></div>'; }).join('') +
+      (chk.missing.length ? '<div class="chk m">ناقص: ' + esc(chk.missing.join('، ')) + '</div>' : '') + chk.oks.map(function (m) { return '<div class="chk o">✓ <span>' + esc(m) + '</span></div>'; }).join('');
+    var builds = N.products().filter(function (p) { return p.cat === 'builds' && p.partsList; });
+    var wmsg = 'السلام عليكم، أبي أراجع تجميعتي:\n' + SLOTS.filter(function (s) { return P[s[0]]; }).map(function (s) { return '• ' + s[1] + ': ' + P[s[0]].name; }).join('\n') + '\nالإجمالي: ' + N.money(chk.total);
+    main.innerHTML = crumbs([['صمّم تجميعتك']]) + '<div class="wrap"><div style="padding:6px 0 14px"><h1 style="font-size:28px">صمّم تجميعتك</h1><p style="color:var(--sub)">اختر القطع ونفحص التوافق تلقائياً. القطع غير المتوافقة تظهر معطّلة مع السبب.</p></div>' +
+      '<div class="bld"><div><div class="slot" style="background:#EEF3FF;border-color:#D5E0FF"><label for="preset">ابدأ من تجميعة جاهزة</label><select id="preset" data-act-change="preset"><option value="">— اختر تجميعة —</option>' + builds.map(function (b) { return '<option value="' + b.id + '">' + esc(b.name) + '</option>'; }).join('') + '</select></div>' + slots + '</div>' +
+      '<aside class="box sticky"><h2 style="font-size:19px;margin-bottom:8px">ملخص التجميعة</h2>' + (msgs || '<div class="chk m">اختر القطع لتظهر نتيجة الفحص</div>') +
+      '<div class="kv" style="margin-top:8px"><span>مجموع القطع</span><span>' + N.money(chk.partsTotal) + '</span></div>' +
+      '<label class="pay" style="margin-top:10px"><input type="checkbox" data-act-change="assemble"' + (B.assemble ? ' checked' : '') + '> تجميع واختبار من المتجر (+ ' + N.money(S.settings.assemblyFee) + ')</label>' +
+      '<div class="kv tot" style="font:800 20px var(--fh)"><span>الإجمالي</span><span>' + N.money(chk.total) + '</span></div>' +
+      '<button class="btn full" data-act="bcart"' + (chk.valid ? '' : ' disabled') + '>' + ic('cart') + ' أضف للسلة</button>' +
+      '<a class="btn alt full" style="margin-top:8px" target="_blank" rel="noopener" href="' + wa(wmsg) + '">' + ic('chat') + ' راجعها معنا عبر واتساب</a>' +
+      '<button class="btn alt full sm" style="margin-top:8px" data-act="breset">إعادة ضبط</button></aside></div></div>';
+  }
+
+  /* ------------------------------------- الصيانة والاستبدال ------------------------------------- */
+  var svcTab = 'fix';
+  function viewService(route) {
+    if (route.q.t) svcTab = route.q.t === 'trade' ? 'trade' : 'fix';
+    function fld(id, label, ph, area) { return '<div class="field" data-f="' + id + '"><label for="' + id + '">' + label + '</label>' + (area ? '<textarea id="' + id + '" name="' + id + '" placeholder="' + (ph || '') + '"></textarea>' : '<input id="' + id + '" name="' + id + '" placeholder="' + (ph || '') + '">') + '<div class="err"></div></div>'; }
+    var fix = '<form data-form="fix" novalidate><div class="field"><label for="stype">نوع الخدمة</label><select id="stype" name="stype"><option>فحص وتشخيص</option><option>تنظيف وتغيير معجون</option><option>ترقية قطع</option><option>تثبيت ويندوز وتعريفات</option><option>تجميع قطع أحضرتها</option><option>أخرى</option></select></div>' +
+      fld('dev', 'نوع الجهاز', 'مثال: تجميعة، لابتوب…') + fld('desc', 'وصف المشكلة أو المطلوب', 'اكتب باختصار ما يحدث', 1) + '<div class="row2">' + fld('name', 'الاسم') + fld('phone', 'رقم الجوال', '05xxxxxxxx') + '</div><button class="btn full">أرسل الطلب</button></form>';
+    var trade = '<form data-form="trade" novalidate><div class="row2">' + fld('part', 'نوع القطعة', 'مثال: كرت شاشة') + fld('model', 'الموديل', 'مثال: GTX 1070') + '</div><div class="field"><label for="cond">حالتها</label><select id="cond" name="cond"><option>ممتازة</option><option>جيدة</option><option>بها آثار استخدام</option><option>بها عطل</option></select></div>' +
+      fld('desc', 'ملاحظات', 'سنة الشراء، وجود فاتورة أو ضمان…', 1) + '<div class="row2">' + fld('name', 'الاسم') + fld('phone', 'رقم الجوال', '05xxxxxxxx') + '</div><button class="btn full">اطلب تقييم القطعة</button></form>';
+    main.innerHTML = crumbs([['الصيانة والاستبدال']]) + '<div class="wrap" style="max-width:760px;padding-bottom:50px"><h1 style="font-size:28px;margin:8px 0 4px">الصيانة والاستبدال</h1><p style="color:var(--sub);margin-bottom:16px">أرسل طلبك ونرد عليك عبر واتساب بالتشخيص أو بسعر التقييم.</p>' +
+      '<div class="tabs"><button class="' + (svcTab === 'fix' ? 'on' : '') + '" data-act="stab" data-t="fix">طلب صيانة</button><button class="' + (svcTab === 'trade' ? 'on' : '') + '" data-act="stab" data-t="trade">استبدال قطعة قديمة</button></div>' +
+      '<div class="box" id="svcbox">' + (svcTab === 'fix' ? fix : trade) + '</div></div>';
+  }
+
+  function viewWarranty() {
+    main.innerHTML = crumbs([['الضمان والفحص']]) + '<div class="wrap" style="max-width:860px;padding-bottom:50px"><h1 style="font-size:28px;margin:8px 0 6px">الضمان والفحص</h1><p style="color:var(--sub);margin-bottom:18px">نضمن كل ما نبيع. هذه مدد الضمان حسب نوع المنتج.</p>' +
+      '<table class="tb"><thead><tr><th>النوع</th><th>الضمان</th><th>ملاحظات</th></tr></thead><tbody>' + S.settings.warranty.map(function (w) { return '<tr><td><b>' + esc(w.type) + '</b></td><td>' + esc(w.term) + '</td><td>' + esc(w.note) + '</td></tr>'; }).join('') + '</tbody></table>' +
+      '<h2 style="font-size:22px;margin:30px 0 12px">أسئلة شائعة</h2>' +
+      '<details><summary>ماذا يغطي ضمان التجميعة؟</summary><p>مشاكل التركيب والتوافق. القطع المشتراة للتركيب الذاتي يغطيها ضمان القطع فقط.</p></details>' +
+      '<details><summary>كيف أتأكد من حالة المستعمل والمجدد؟</summary><p>كل منتج معه تقرير فحص وصور حقيقية، وتجد بنود الفحص في صفحة المنتج.</p></details>' +
+      '<details><summary>كيف أستبدل أو أرجع منتجاً؟</summary><p>تواصل معنا عبر واتساب خلال فترة الضمان المذكورة، ونفحص المنتج ونستبدله إذا ثبت العيب.</p></details>' +
+      '<details><summary>هل تشحنون خارج المدينة؟</summary><p>نعم، بتغليف احترافي وتأمين على الشحنات.</p></details>' +
+      '<p style="margin-top:18px"><a class="btn wa" target="_blank" rel="noopener" href="' + wa('السلام عليكم، عندي سؤال عن الضمان') + '">' + ic('chat') + ' اسألنا عبر واتساب</a></p></div>';
+  }
+  function viewNotFound() { main.innerHTML = '<div class="wrap" style="padding:60px 14px;text-align:center"><h1>الصفحة غير موجودة</h1><p style="color:var(--sub);margin:8px 0 16px">ربما تغيّر الرابط أو حُذف المنتج.</p><a class="btn" href="#/">الرئيسية</a></div>'; }
+
+  /* ------------------------------------------ الموجّه ------------------------------------------ */
+  var lastPath = '';
+  function parse() {
+    var h = location.hash.replace(/^#/, '') || '/'; var qi = h.indexOf('?'); var path = qi < 0 ? h : h.slice(0, qi), qs = qi < 0 ? '' : h.slice(qi + 1), q = {};
+    qs.split('&').forEach(function (kv) { if (!kv) return; var i = kv.indexOf('='); try { q[decodeURIComponent(kv.slice(0, i < 0 ? undefined : i))] = i < 0 ? '' : decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' ')); } catch (e) {} });
+    return { path: path, seg: path.split('/').filter(Boolean), q: q };
+  }
+  function render() {
+    var r = parse(), s = r.seg[0] || '';
+    var map = { '': viewHome, shop: viewShop, p: viewProduct, cart: viewCart, checkout: viewCheckout, order: viewOrder, orders: viewOrders, account: viewAccount, builder: viewBuilder, service: viewService, warranty: viewWarranty };
+    var titles = { '': 'تجميعات وقطع كمبيوتر', shop: 'المتجر', p: 'المنتج', cart: 'السلة', checkout: 'إتمام الطلب', builder: 'صمّم تجميعتك', service: 'الصيانة والاستبدال', warranty: 'الضمان', orders: 'طلباتي', account: 'حساب المشتري', order: 'تأكيد الطلب' };
+    (map[s] || viewNotFound)(r);
+    document.title = (titles[s] || 'Nuvostack') + ' | ' + S.settings.name;
+    markNav(r); closeMenu();
+    var key = r.path + (s === 'shop' || s === 'builder' ? '' : '?' + JSON.stringify(r.q));
+    if (key !== lastPath) { window.scrollTo(0, 0); }
+    lastPath = key; badge();
+  }
+  function closeMenu() { $('#nav').classList.remove('on'); $('#scrim').classList.remove('on'); }
+
+  /* ------------------------------------------- الأحداث ------------------------------------------- */
+  function validate(form, rules) {
+    var ok = true;
+    rules.forEach(function (r) {
+      var el = form.elements[r[0]], f = el.closest('.field'), v = el.value.trim(), bad = '';
+      if (!v) bad = 'هذا الحقل مطلوب'; else if (r[1] === 'phone' && !N.validPhone(v)) bad = 'اكتب رقم جوال سعودي صحيح مثل 0500000000'; else if (r[1] === 'min3' && v.length < 3) bad = 'اكتب الاسم كاملاً';
+      f.classList.toggle('bad', !!bad); if (bad) { f.querySelector('.err').textContent = bad; ok = false; }
+    });
+    if (!ok) { var first = form.querySelector('.bad input,.bad textarea'); if (first) first.focus(); }
+    return ok;
+  }
+  function svcDone(title, lines) {
+    var msg = lines.join('\n');
+    $('#svcbox').innerHTML = '<div style="text-align:center;padding:14px"><div class="ok">' + ic('check') + '</div><h2>' + title + '</h2><p style="color:var(--sub);margin:6px 0 16px">اضغط الزر لإرسال التفاصيل عبر واتساب ونرد عليك بأقرب وقت.</p><a class="btn wa" target="_blank" rel="noopener" href="' + wa(msg) + '">' + ic('chat') + ' أرسل عبر واتساب</a></div>';
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-act]'); if (!t) { var sg = $('#sugg'); if (sg && !e.target.closest('.search')) sg.classList.remove('on'); return; }
+    var a = t.getAttribute('data-act'), id = t.getAttribute('data-id'), r = parse();
+    if (a === 'add') { N.cartAdd(id, 1); badge(); toast('تمت الإضافة إلى السلة'); }
+    else if (a === 'addq') { N.cartAdd(id, A.qty || 1); badge(); toast('تمت الإضافة إلى السلة'); }
+    else if (a === 'buynow') { N.cartAdd(id, A.qty || 1); location.hash = '#/cart'; }
+    else if (a === 'pq') { A.qty = Math.max(1, Math.min(20, (A.qty || 1) + Number(t.getAttribute('data-d')))); $('#pqty').textContent = A.qty; }
+    else if (a === 'gal') { var i = Number(t.getAttribute('data-i')); $('#gmain').innerHTML = imgTag(A.cur, i); $$('.thumbs button').forEach(function (b, j) { b.classList.toggle('on', j === i); }); }
+    else if (a === 'ptab') { pdpTab = t.getAttribute('data-t'); $$('.tabs2 button').forEach(function (b) { b.classList.toggle('on', b === t); }); $('#tabp').innerHTML = A.tabs.filter(function (x) { return x[0] === pdpTab; })[0][2]; }
+    else if (a === 'cq') { var l = N.cartGet().filter(function (x) { return x.key === t.getAttribute('data-k'); })[0]; if (l) N.cartSetQty(l.key, l.qty + Number(t.getAttribute('data-d'))); viewCart(); badge(); }
+    else if (a === 'rm') { N.cartRemove(t.getAttribute('data-k')); viewCart(); badge(); }
+    else if (a === 'account-logout') { authUser = null; localStorage.removeItem(SESSION_KEY); location.hash = '#/account'; render(); }
+    else if (a === 'menu') { $('#nav').classList.add('on'); $('#scrim').classList.add('on'); }
+    else if (a === 'closeMenu') closeMenu();
+    else if (a === 'filters') { var sd = $('#side'); sd.classList.toggle('on'); $('#sx').style.display = sd.classList.contains('on') ? 'grid' : 'none'; }
+    else if (a === 'more') setQ(r, { n: t.getAttribute('data-n') });
+    else if (a === 'tier') { homeTier = t.getAttribute('data-t'); $$('#ttabs button').forEach(function (b) { b.classList.toggle('on', b === t); }); A.drawTier(); }
+    else if (a === 'budget') { F.budget = Number(t.getAttribute('data-v')); $('#frange').value = F.budget; $('#fval').textContent = F.budget.toLocaleString('en-US'); finderResult(); }
+    else if (a === 'use') { F.use = t.getAttribute('data-u'); $$('#fuse .chip').forEach(function (b) { b.classList.toggle('on', b === t); }); finderResult(); }
+    else if (a === 'bcart') { var c = N.checkBuild(B.sel, B.assemble); if (c.valid) { N.cartAddCustom(B.sel, B.assemble); badge(); toast('أضيفت التجميعة إلى السلة'); location.hash = '#/cart'; } }
+    else if (a === 'breset') { B = { sel: {}, assemble: true }; viewBuilder(parse()); }
+    else if (a === 'stab') { svcTab = t.getAttribute('data-t'); viewService({ q: {} }); }
+  });
+
+  document.addEventListener('change', function (e) {
+    var t = e.target, r = parse();
+    if (t.hasAttribute('data-slot')) { B.sel[t.getAttribute('data-slot')] = t.value; viewBuilder(r); return; }
+    if (t.getAttribute('data-act-change') === 'preset') { var bp = N.byId(t.value); if (bp && bp.partsList) { B.sel = {}; bp.partsList.forEach(function (x) { B.sel[x.sub] = x.id; }); viewBuilder(r); } return; }
+    if (t.getAttribute('data-act-change') === 'assemble') { B.assemble = t.checked; viewBuilder(r); return; }
+    if (t.hasAttribute('data-brand')) { var cur = (r.q.brand ? r.q.brand.split(',') : []), b = t.getAttribute('data-brand'); cur = t.checked ? cur.concat(b) : cur.filter(function (x) { return x !== b; }); setQ(r, { brand: cur.join(',') }); return; }
+    if (t.hasAttribute('data-sf')) { var k = t.getAttribute('data-sf'); setQ(r, (function () { var o = {}; o[k] = t.type === 'checkbox' ? (t.checked ? '1' : '') : t.value; return o; })()); }
+  });
+
+  document.addEventListener('submit', async function (e) {
+    var f = e.target, kind = f.getAttribute('data-form');
+    if (f.id === 'sform') { e.preventDefault(); var v = $('#q').value.trim(); location.hash = hashOf({ q: v }); $('#sugg').classList.remove('on'); return; }
+    if (!kind) return; e.preventDefault();
+    if (kind === 'buyer-register') {
+      var nm = f.elements.full_name.value.trim(), em = f.elements.email.value.trim(), pw = f.elements.password.value;
+      if (nm.length < 3 || pw.length < 6) { authMessage('تأكد من الاسم وكلمة المرور (6 أحرف على الأقل).', 'error'); return; }
+      var phone = f.elements.phone.value.trim(), normalizedEmail = em.toLowerCase();
+      var existing = buyersGet();
+      if (existing.some(function (u) { return u.email === normalizedEmail; })) { authMessage('هذا البريد مسجل مسبقاً. سجّل الدخول بدلاً من إنشاء حساب جديد.', 'error'); return; }
+      var digest = await passwordDigest(pw);
+      var buyer = { id: 'buyer_' + Date.now().toString(36), full_name: nm, email: normalizedEmail, phone: phone, password_hash: digest, created_at: new Date().toISOString() };
+      existing.push(buyer); buyersSave(existing); sessionSave(buyer); location.hash = '#/account'; render();
+    } else if (kind === 'buyer-login') {
+      var loginEmail = f.elements.email.value.trim().toLowerCase(), loginPassword = f.elements.password.value;
+      var buyerList = buyersGet(), found = buyerList.filter(function (u) { return u.email === loginEmail; })[0];
+      if (!found || found.password_hash !== await passwordDigest(loginPassword)) { authMessage('البريد الإلكتروني أو كلمة المرور غير صحيحة.', 'error'); return; }
+      sessionSave(found); location.hash = '#/account'; render();
+    } else if (kind === 'coupon') { var c = f.elements.c.value.trim().toUpperCase(); if (!c) { couponCode = ''; viewCart(); return; } if (S.settings.coupons[c]) { couponCode = c; toast('تم تطبيق ' + S.settings.coupons[c].label); } else { couponCode = ''; toast('كود الخصم غير صحيح'); } viewCart(); }
+    else if (kind === 'checkout') {
+      if (!validate(f, [['name', 'min3'], ['phone', 'phone'], ['city'], ['district'], ['address']])) return;
+      var t = N.cartTotals(couponCode), cust = { name: f.elements.name.value.trim(), phone: f.elements.phone.value.trim(), city: f.elements.city.value.trim(), district: f.elements.district.value.trim(), address: f.elements.address.value.trim(), notes: f.elements.notes.value.trim() };
+      var o = { no: N.newOrderNo(), date: Date.now(), status: 'تم الاستلام', lines: t.lines.map(function (l) { return { name: l.name, qty: l.qty, total: l.total }; }), subtotal: t.subtotal, discount: t.discount, shipping: t.shipping, total: t.total, pay: f.elements.pay.value, customer: cust };
+      N.orderSave(o); N.LS.set('nv_customer', { name: cust.name, phone: cust.phone, city: cust.city, district: cust.district, address: cust.address }); N.cartClear(); couponCode = ''; badge(); location.hash = '#/order/' + o.no;
+    }
+    else if (kind === 'fix') { if (!validate(f, [['dev'], ['desc'], ['name', 'min3'], ['phone', 'phone']])) return; svcDone('وصل طلب الصيانة', ['السلام عليكم، طلب صيانة', 'الخدمة: ' + f.elements.stype.value, 'الجهاز: ' + f.elements.dev.value, 'المشكلة: ' + f.elements.desc.value, 'الاسم: ' + f.elements.name.value, 'الجوال: ' + f.elements.phone.value]); }
+    else if (kind === 'trade') { if (!validate(f, [['part'], ['model'], ['name', 'min3'], ['phone', 'phone']])) return; svcDone('وصل طلب التقييم', ['السلام عليكم، أبي تقييم قطعة للاستبدال', 'القطعة: ' + f.elements.part.value + ' ' + f.elements.model.value, 'الحالة: ' + f.elements.cond.value, 'ملاحظات: ' + f.elements.desc.value, 'الاسم: ' + f.elements.name.value, 'الجوال: ' + f.elements.phone.value]); }
+  });
+
+  document.addEventListener('input', function (e) {
+    if (e.target.id !== 'q') return;
+    var v = e.target.value.trim(), sg = $('#sugg'); if (v.length < 2) { sg.classList.remove('on'); return; }
+    var l = N.sortProducts(N.filterProducts({ q: v }), '').slice(0, 6);
+    sg.innerHTML = l.length ? l.map(function (p) { return '<a href="#/p/' + p.id + '"><span><bdi>' + esc(p.name) + '</bdi></span><span>' + N.money(p.price) + '</span></a>'; }).join('') : '<a href="#/shop?q=' + encodeURIComponent(v) + '"><span>لا نتائج، اضغط للبحث الموسّع</span></a>';
+    sg.classList.add('on');
+  });
+
+  A.start = function () {
+    main = $('#main'); sessionLoad(); chrome(); window.addEventListener('hashchange', render); render();
+  };
+})();
+
+</script>
+<script>NVApp.start();</script>
+</body>
+</html>

@@ -1546,16 +1546,10 @@ window.STORE = {
       });
       if (signup.error) { authMessage(signup.error.message || 'تعذر إنشاء الحساب. تحقق من البيانات وحاول مجدداً.', 'error'); return; }
       if (!signup.data.session) {
-        main.innerHTML = crumbs([['تأكيد البريد الإلكتروني']]) + '<div class="account-wrap"><div class="account-card"><h1>تأكيد البريد الإلكتروني</h1><p class="account-sub">أدخل رمز التحقق المكوّن من 6 أرقام الذي أرسلناه إلى ' + esc(em) + '.</p><div id="accountMsg" class="account-msg show success">افحص الوارد والرسائل غير المرغوب فيها.</div><form data-form="buyer-verify" autocomplete="one-time-code"><input type="hidden" name="email" value="' + esc(em) + '"><div class="field"><label for="buyerOtp">رمز التحقق</label><input id="buyerOtp" name="token" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" minlength="6" required placeholder="123456"><div class="err">أدخل الرمز المكوّن من 6 أرقام</div></div><button class="btn full" type="submit">تأكيد البريد</button></form><p class="account-sub" style="margin-top:14px"><a href="#/account?mode=register">العودة للتسجيل</a></p></div></div>';
+        main.innerHTML = crumbs([['تأكيد البريد الإلكتروني']]) + '<div class="account-wrap"><div class="account-card"><h1>تحقق من بريدك الإلكتروني</h1><p class="account-sub">أرسلنا لك رابط تأكيد إلى ' + esc(em) + '. افتح الرسالة واضغط رابط التأكيد، ثم ارجع إلى الموقع وسجّل الدخول.</p><div class="account-msg show success">إذا لم تجد الرسالة، افحص البريد غير المرغوب فيه (Spam).</div><a class="btn full" href="#/account?mode=login">الانتقال إلى تسجيل الدخول</a></div></div>';
         return;
       }
       await loadBuyerProfile(signup.data.user);
-      location.hash = '#/account'; render();
-    } else if (kind === 'buyer-verify') {
-      var verifyEmail = f.elements.email.value.trim().toLowerCase(), verifyToken = f.elements.token.value.trim();
-      var verified = await supabaseClient.auth.verifyOtp({ email: verifyEmail, token: verifyToken, type: 'signup' });
-      if (verified.error) { authMessage('رمز التحقق غير صحيح أو منتهي الصلاحية. اطلب رمزاً جديداً.', 'error'); return; }
-      await loadBuyerProfile(verified.data.user);
       location.hash = '#/account'; render();
     } else if (kind === 'buyer-login') {
       var loginEmail = f.elements.email.value.trim().toLowerCase(), loginPassword = f.elements.password.value;
